@@ -247,7 +247,7 @@
   <!-- ========================================================== -->
   <section class="cat-entry" id="two-col" data-snippet="tpl-two-col">
     <div class="cat-entry__head"><h2 class="cat-entry__title">Two columns</h2><span class="cat-entry__classes">.atl-two-col · --wide · --reverse · .atl-img-inset</span></div>
-    <p class="cat-entry__desc">Image + text side by side, stacked on mobile. <code>--wide</code> gives the larger content-page gap, <code>--reverse</code> puts the image on the right, <code>atl-img-inset</code> adds breathing room around the image. A button inside a stack hugs its label automatically.</p>
+    <p class="cat-entry__desc">Image + text side by side, stacked on mobile. <code>--wide</code> gives the larger content-page gap, <code>--reverse</code> puts the image on the right, <code>--media-top</code> moves the last column (image) above the text on mobile with a tighter gap — use it whenever the image comes after the text, <code>atl-img-inset</code> adds breathing room around the image. A button inside a stack hugs its label automatically.</p>
   </section>
   <template id="tpl-two-col">
 <!-- SECTION: Content (two columns) -->
@@ -439,7 +439,7 @@
 <!-- SECTION: Next Taste -->
 <div class="atl-section atl-section--next">
   <div class="atl-container">
-    <div class="atl-two-col atl-two-col--wide">
+    <div class="atl-two-col atl-two-col--wide atl-two-col--media-top">
       <div class="atl-stack-4">
         <h2 class="atl-heading-2">Privlačenje i uključivost</h2>
         <a href="https://careers.atlanticgrupa.com/content/Okusi-ukljucenosti/?locale=hr_HR" class="atl-btn atl-btn--primary">Nastavi čitati</a>
@@ -545,7 +545,7 @@ atl-mt-2 · atl-mt-6 · atl-mb-1 · atl-mb-4 · atl-mb-6 · atl-mb-8
 
 <!-- Layout -->
 atl-stack-2 / 4 / 6 / 8 / 12 (vertical gap) · atl-btn-row (buttons side by side)
-atl-two-col--wide · atl-two-col--reverse · atl-two-col--2-1
+atl-two-col--wide · atl-two-col--reverse · atl-two-col--2-1 · atl-two-col--media-top
 
 <!-- Images -->
 atl-img-full (full width) · atl-img-inset (padding around) · atl-avatar (round portrait)

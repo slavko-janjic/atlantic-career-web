@@ -549,6 +549,16 @@ a {
   }
 }
 
+/* Media (the last column) moves above the text on mobile, keeping them close together */
+@media (max-width: 767px) {
+  .atl-two-col--media-top {
+    gap: var(--atl-sp-3);
+  }
+  .atl-two-col--media-top > :last-child {
+    order: -1;
+  }
+}
+
 /* ---- atl-avatar (round portrait) ---- */
 
 .atl-avatar {
@@ -560,6 +570,7 @@ a {
 
 @media (max-width: 767px) {
   .atl-avatar {
+    max-width: 200px;
     margin-right: auto;
   }
 }
@@ -1460,13 +1471,14 @@ a {
 @media (max-width: 767px) {
   .atl-theme-pharma .atl-carousel__slide-inner {
     flex-direction: column;
+    gap: var(--atl-sp-3);
   }
 
-  /* Portrait above the quote on mobile */
+  /* Smaller portrait above the quote on mobile */
   .atl-theme-pharma .atl-carousel__slide-image {
     order: -1;
     width: 100%;
-    max-width: 300px;
+    max-width: 200px;
   }
 }
 
