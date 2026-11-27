@@ -33,6 +33,13 @@
 <!-- PAGE STYLES (page-specific only, shared styles are global) -->
 <!-- ============================================================ -->
 <style>
+    /* ---- partners section ---- */
+    .atl-section--partners {
+      border-top: 1px solid var(--atl-border);
+      padding-top: var(--atl-sp-8);
+      padding-bottom: var(--atl-sp-8);
+    }
+
     /* ---- partner logos grid ---- */
     .atl-partner-logos {
       display: grid;
@@ -106,7 +113,7 @@
 <!-- ============================================================ -->
 <!-- SECTION: Partners                                            -->
 <!-- ============================================================ -->
-<div class="atl-section atl-section--partners" style="border-top: 1px solid var(--atl-border); padding-top: var(--atl-sp-8); padding-bottom: var(--atl-sp-8);">
+<div class="atl-section atl-section--partners">
   <div class="atl-container">
     <div class="atl-stack-6">
       <p class="atl-body" style="text-align: center; max-width: 900px; margin: 0 auto; color: var(--atl-dark)">S partnerstvima s globalnim liderima poput MARS-a, Unilevera, Ferrera, Raucha i Johnson &amp; Johnsona, bit ćete u vrhu industrije, a tehnološki napredna radna okolina s visokoregalnim skladištima, robotima i digitalizacijom čini nas pametnim izborom za posao.</p>
@@ -145,9 +152,9 @@
     <div class="atl-stack-8">
       <div class="atl-stack-6">
         <h2 class="atl-heading-2">Priče iz Atlanticove prodaje</h2>
-        <a href="https://www.youtube.com/watch?v=u37tncAgyJo" target="_blank" rel="noopener" style="display: block; position: relative; text-decoration: none;">
-          <img src="https://img.youtube.com/vi/u37tncAgyJo/maxresdefault.jpg" alt="Savjeti i iskustva u prodaji" style="width: 100%; height: auto; display: block;">
-          <div style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;">
+        <a href="https://www.youtube.com/watch?v=u37tncAgyJo" target="_blank" rel="noopener" class="atl-video atl-video--natural">
+          <img src="https://img.youtube.com/vi/u37tncAgyJo/maxresdefault.jpg" alt="Savjeti i iskustva u prodaji">
+          <div class="atl-video__play">
             <svg width="80" height="56" viewBox="0 0 80 56" fill="none" xmlns="http://www.w3.org/2000/svg">
               <rect width="80" height="56" rx="12" fill="#FF0000"/>
               <polygon points="32,16 32,40 56,28" fill="white"/>
@@ -174,7 +181,7 @@
     <div class="atl-stack-4">
       <h2 class="atl-heading-2">Benefiti koji te čekaju</h2>
       <p class="atl-body">Uz Trade akademiju, svi Atlantikovci imaju na raspolaganju čitav niz razvojnih mogućnosti i benefita o kojima možete saznati više iz naše rubrike "Začini svoju karijeru".</p>
-      <a class="atl-btn atl-btn--primary" href="https://careers.atlanticgrupa.com/content/Benefiti/?locale=hr_HR" style="display: inline-block; align-self: flex-start;">Začini svoju karijeru</a>
+      <a class="atl-btn atl-btn--primary" href="https://careers.atlanticgrupa.com/content/Benefiti/?locale=hr_HR">Začini svoju karijeru</a>
     </div>
   </div>
 </div>
@@ -186,9 +193,9 @@
   <div class="atl-container">
     <div class="atl-stack-8">
       <h2 class="atl-heading-2">Što kažu naši Atlantikovci</h2>
-      <div class="atl-row" style="gap: 4rem;">
+      <div class="atl-row atl-testimonials">
         <div class="atl-col-4 atl-stack-4">
-          <img src="https://rmkcdn.successfactors.com/fbe9912e/ef4cc147-0209-4d95-8c19-0.jpg" alt="Kristina Kerep" style="width: 100%; height: auto; display: block;">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/ef4cc147-0209-4d95-8c19-0.jpg" alt="Kristina Kerep" class="atl-testimonial__img">
           <div class="atl-stack-2">
             <div>
               <p class="atl-subheading">Kristina Kerep</p>
@@ -198,7 +205,7 @@
           </div>
         </div>
         <div class="atl-col-4 atl-stack-4">
-          <img src="https://rmkcdn.successfactors.com/fbe9912e/f8f28525-2952-4043-994b-e.jpg" alt="Robert Slunjski" style="width: 100%; height: auto; display: block;">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/f8f28525-2952-4043-994b-e.jpg" alt="Robert Slunjski" class="atl-testimonial__img">
           <div class="atl-stack-2">
             <div>
               <p class="atl-subheading">Robert Slunjski</p>
@@ -208,7 +215,7 @@
           </div>
         </div>
         <div class="atl-col-4 atl-stack-4">
-          <img src="https://rmkcdn.successfactors.com/fbe9912e/59db5885-2e13-4025-a75c-6.jpg" alt="Mia Lisak" style="width: 100%; height: auto; display: block;">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/59db5885-2e13-4025-a75c-6.jpg" alt="Mia Lisak" class="atl-testimonial__img">
           <div class="atl-stack-2">
             <div>
               <p class="atl-subheading">Mia Lisak</p>
@@ -236,7 +243,7 @@
       <div class="atl-stack-4">
         <h2 class="atl-heading-2">Distribuiramo u velikom broju!</h2>
         <p class="atl-body">Atlantic Grupa vodeći je distributer robe široke potrošnje u regiji jugoistočne Europe sa 17 distribucijskih centara, više od tisuću vozila i direktnim pristupom u više od 70 tisuća prodajnih mjesta. Uz brendove iz vlastite proizvodnje, naš distribucijski portfelj uključuje neke od najpoznatijih svjetskih i regionalnih marki</p>
-        <a class="atl-btn atl-btn--primary" href="https://www.atlanticgrupa.com/hr/proizvodi-i-distribucija/distribucija/o-distribuciji/" style="display: inline-block; align-self: flex-start;">Distribucija</a>
+        <a class="atl-btn atl-btn--primary" href="https://www.atlanticgrupa.com/hr/proizvodi-i-distribucija/distribucija/o-distribuciji/">Distribucija</a>
       </div>
       <div>
         <div style="padding: var(--atl-sp-6) 0;">
@@ -255,7 +262,7 @@
 <!-- ============================================================ -->
 <!-- SECTION: Job links                                           -->
 <!-- ============================================================ -->
-<div class="atl-section atl-section--jobs" style="padding-bottom: var(--atl-sp-8);">
+<div class="atl-section atl-section--jobs">
   <div class="atl-container">
     <h2 class="atl-heading-2">Prilika je na stolu, odaberi svoju!</h2>
   </div>
@@ -266,18 +273,18 @@
       <div class="atl-apply__inner">
         <span class="atl-apply__text">Meni poslova - Pogledaj trenutno otvorene pozicije!</span>
         <div class="atl-apply__arrow">
-          <img src="https://rmkcdn.successfactors.com/fbe9912e/b0393cdf-434c-414e-bff2-d.png" alt="" style="width:48px; height:auto;">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/b0393cdf-434c-414e-bff2-d.png" alt="">
         </div>
       </div>
     </div>
   </a>
-  <div class="atl-container"><div style="height: 1px; background: var(--atl-border);"></div></div>
+  <div class="atl-container"><hr class="atl-rule"></div>
   <a class="atl-apply" href="https://careers.atlanticgrupa.com/content/Talent-Community/">
     <div class="atl-container">
       <div class="atl-apply__inner">
         <span class="atl-apply__text">Postani dio našeg tima - upiši se u bazu potencijalnih kandidata!</span>
         <div class="atl-apply__arrow">
-          <img src="https://rmkcdn.successfactors.com/fbe9912e/b0393cdf-434c-414e-bff2-d.png" alt="" style="width:48px; height:auto;">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/b0393cdf-434c-414e-bff2-d.png" alt="">
         </div>
       </div>
     </div>
