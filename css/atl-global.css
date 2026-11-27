@@ -295,6 +295,28 @@ a {
   }
 }
 
+/* ---- atl-hero--photo (background photo set inline, white text on top) ---- */
+
+.atl-hero--photo h1,
+.atl-hero--photo h2,
+.atl-hero--photo .atl-body,
+.atl-hero--photo .atl-lead {
+  color: var(--atl-white);
+}
+
+/* ---- atl-hero--red (solid red statement banner) ---- */
+
+.atl-hero--red {
+  background-color: var(--atl-red);
+}
+
+.atl-hero--red h1,
+.atl-hero--red h2,
+.atl-hero--red .atl-body,
+.atl-hero--red .atl-lead {
+  color: var(--atl-white);
+}
+
 /* ---- atl-hero--image (full-bleed photo, no text) ---- */
 
 .atl-hero--image {

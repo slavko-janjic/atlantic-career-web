@@ -76,6 +76,8 @@
   <a href="#intro">Intro</a>
   <a href="#hero-split">Hero — split</a>
   <a href="#hero-image">Hero — image</a>
+  <a href="#hero-photo">Hero — photo + text</a>
+  <a href="#hero-red">Hero — red banner</a>
   <a href="#parallax">Parallax</a>
   <div class="cat-group">Content</div>
   <a href="#text-block">Text blocks</a>
@@ -150,6 +152,34 @@
 <!-- SECTION: Hero -->
 <div class="atl-hero atl-hero--image">
   <img class="atl-hero__bg" src="https://rmkcdn.successfactors.com/fbe9912e/038afa4a-e9b3-42f9-b6a9-d.jpg" alt="Benefiti rada u Atlantic Grupi">
+</div>
+  </template>
+
+  <!-- ========================================================== -->
+  <section class="cat-entry" id="hero-photo" data-snippet="tpl-hero-photo">
+    <div class="cat-entry__head"><h2 class="cat-entry__title">Hero — photo + text</h2><span class="cat-entry__classes">.atl-hero.atl-hero--photo</span></div>
+    <p class="cat-entry__desc">Background photo with a white headline on the left half. Set the photo with inline <code>background-image</code>; pick one with a calm area behind the text.</p>
+  </section>
+  <template id="tpl-hero-photo">
+<!-- SECTION: Hero Banner -->
+<div class="atl-hero atl-hero--photo" style="background-image: url('https://rmkcdn.successfactors.com/fbe9912e/707bee18-f579-4a2e-8ba3-2.jpg')">
+  <div class="atl-hero__content">
+    <h1 class="atl-heading-1">Sezona s najboljima</h1>
+  </div>
+</div>
+  </template>
+
+  <!-- ========================================================== -->
+  <section class="cat-entry" id="hero-red" data-snippet="tpl-hero-red">
+    <div class="cat-entry__head"><h2 class="cat-entry__title">Hero — red banner</h2><span class="cat-entry__classes">.atl-hero.atl-hero--red</span></div>
+    <p class="cat-entry__desc">Solid red statement band with white text, e.g. awards or employer-branding claims. Works mid-page too.</p>
+  </section>
+  <template id="tpl-hero-red">
+<!-- SECTION: Employer branding banner -->
+<div class="atl-hero atl-hero--red">
+  <div class="atl-hero__content">
+    <h2 class="atl-heading-2">Atlantic Grupa je među TOP 10 najboljih poslodavaca u Hrvatskoj petu godinu uzastopce.</h2>
+  </div>
 </div>
   </template>
 
