@@ -263,6 +263,7 @@ a {
 .atl-stack-4 { display: flex; flex-direction: column; gap: var(--atl-sp-4); }
 .atl-stack-6 { display: flex; flex-direction: column; gap: var(--atl-sp-6); }
 .atl-stack-8 { display: flex; flex-direction: column; gap: var(--atl-sp-8); }
+.atl-stack-12 { display: flex; flex-direction: column; gap: var(--atl-sp-12); }
 
 /* === COMPONENTS === */
 
@@ -478,10 +479,16 @@ a {
 
 /* ---- atl-rule ---- */
 
+/* Drawn with a background so it stays exactly 1px at any zoom level */
 .atl-rule {
   border: none;
-  border-top: 1px solid var(--atl-border);
+  height: 1px;
+  background-color: var(--atl-border);
   margin: 0;
+}
+
+.atl-rule--accent {
+  background-color: var(--atl-accent);
 }
 
 /* ---- atl-two-col ---- */
@@ -529,6 +536,28 @@ a {
   .atl-img-inset {
     padding: var(--atl-sp-3);
   }
+}
+
+/* Wide text column + narrow media column (kept side by side on mobile) */
+.atl-two-col--2-1 {
+  grid-template-columns: 2fr 1fr;
+}
+
+/* ---- atl-avatar (round portrait) ---- */
+
+.atl-avatar {
+  border-radius: 50%;
+  max-width: 280px;
+  width: 100%;
+  margin-left: auto;
+}
+
+/* ---- atl-btn-row (several buttons side by side) ---- */
+
+.atl-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--atl-sp-2);
 }
 
 /* ---- atl-video (YouTube thumbnail with play button) ---- */
@@ -735,6 +764,31 @@ a {
   height: auto;
   margin-left: var(--atl-sp-4);
   display: block;
+}
+
+/* Accent-coloured banner (green inside the Farmacia theme) */
+.atl-apply-banner--accent {
+  background-color: var(--atl-accent);
+}
+
+/* Two-line banner: big title + smaller note with an email */
+.atl-apply-banner__title {
+  font-family: var(--atl-font-black);
+  font-size: clamp(2rem, 3vw, 3.6rem);
+  color: var(--atl-white);
+  line-height: 1.1;
+  margin: 0 0 var(--atl-sp-1);
+}
+
+.atl-apply-banner__note {
+  font-family: var(--atl-font-black);
+  font-size: clamp(1.2rem, 1.4vw, 1.8rem);
+  color: var(--atl-dark);
+}
+
+.atl-apply-banner__email {
+  color: var(--atl-white);
+  text-decoration: underline;
 }
 
 @media (max-width: 767px) {
@@ -967,9 +1021,24 @@ a {
 .atl-left   { text-align: left; }
 .atl-right  { text-align: right; }
 
-.atl-color-red   { color: var(--atl-red) !important; }
-.atl-color-dark  { color: var(--atl-dark) !important; }
-.atl-color-white { color: var(--atl-white) !important; }
+.atl-color-red      { color: var(--atl-red) !important; }
+.atl-color-dark     { color: var(--atl-dark) !important; }
+.atl-color-white    { color: var(--atl-white) !important; }
+.atl-color-white-90 { color: rgba(255, 255, 255, 0.9) !important; }
+.atl-color-accent   { color: var(--atl-accent) !important; }
+.atl-color-muted    { color: #888 !important; }
+.atl-color-muted strong { color: var(--atl-dark); }
+
+.atl-uppercase { text-transform: uppercase; }
+
+.atl-img-full { width: 100%; height: auto; }
+
+.atl-mt-2 { margin-top: var(--atl-sp-2); }
+.atl-mt-6 { margin-top: var(--atl-sp-6); }
+.atl-mb-1 { margin-bottom: var(--atl-sp-1); }
+.atl-mb-4 { margin-bottom: var(--atl-sp-4); }
+.atl-mb-6 { margin-bottom: var(--atl-sp-6); }
+.atl-mb-8 { margin-bottom: var(--atl-sp-8); }
 
 .atl-bg-alt   { background-color: var(--atl-bg); }
 .atl-bg-white { background-color: var(--atl-white); }
@@ -1335,6 +1404,7 @@ a {
 .atl-theme-pharma .atl-carousel {
   padding: var(--atl-sp-12) 0;
   overflow: hidden;
+  background: var(--atl-white);
 }
 
 .atl-theme-pharma .atl-carousel__track {
@@ -1432,6 +1502,89 @@ a {
 
 .atl-theme-pharma .atl-carousel__dot.is-active {
   background: var(--atl-pharma-green);
+}
+
+/* ---- pharma badge (round illustration + uppercase title above the hero) ---- */
+.atl-theme-pharma .atl-pharma-badge {
+  text-align: center;
+  padding: 0 var(--atl-gap);
+}
+
+.atl-theme-pharma .atl-pharma-badge img {
+  max-width: 280px;
+  width: 35%;
+  height: auto;
+  display: inline-block;
+}
+
+.atl-theme-pharma .atl-pharma-badge__title {
+  text-align: center;
+  padding: var(--atl-sp-4) var(--atl-gap) var(--atl-sp-6);
+}
+
+/* ---- pharma leaf (decoration overlapping the neighbouring section) ---- */
+.atl-theme-pharma .atl-pharma-leaf {
+  text-align: center;
+  position: relative;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.atl-theme-pharma .atl-pharma-leaf img {
+  width: auto;
+  display: inline-block;
+}
+
+.atl-theme-pharma .atl-pharma-leaf--top {
+  margin-top: -60px;
+}
+
+.atl-theme-pharma .atl-pharma-leaf--top img {
+  height: 120px;
+}
+
+.atl-theme-pharma .atl-pharma-leaf--bottom {
+  margin-bottom: -100px;
+}
+
+.atl-theme-pharma .atl-pharma-leaf--bottom img {
+  height: 200px;
+}
+
+/* ---- pharma illustration (centred image in a narrow column) ---- */
+.atl-theme-pharma .atl-pharma-illustration {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.atl-theme-pharma .atl-pharma-illustration img {
+  max-width: 320px;
+  width: 100%;
+  height: auto;
+}
+
+.atl-theme-pharma .atl-pharma-illustration--lg {
+  align-items: normal;
+}
+
+.atl-theme-pharma .atl-pharma-illustration--lg img {
+  max-width: 360px;
+}
+
+/* ---- pharma footer logos ---- */
+.atl-theme-pharma .atl-pharma-footer-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--atl-sp-8);
+  padding-bottom: var(--atl-sp-6);
+  margin-bottom: var(--atl-sp-6);
+}
+
+.atl-theme-pharma .atl-pharma-footer-logos img {
+  max-height: 40px;
+  width: auto;
 }
 
 /* === LANGUAGE OVERRIDES ===

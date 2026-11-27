@@ -33,11 +33,32 @@
 <!-- PAGE STYLES (page-specific only, shared styles are global) -->
 <!-- ============================================================ -->
 <style>
+    /* ---- tagline text column ---- */
+    .atl-tagline__text {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    /* ---- stats in the distribution section ---- */
+    .atl-stat {
+      padding: var(--atl-sp-6) 0;
+    }
+
+    .atl-stat + .atl-stat {
+      border-top: 1px solid var(--atl-border);
+    }
+
     /* ---- partners section ---- */
     .atl-section--partners {
       border-top: 1px solid var(--atl-border);
       padding-top: var(--atl-sp-8);
       padding-bottom: var(--atl-sp-8);
+    }
+
+    .atl-partners__text {
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
     }
 
     /* ---- partner logos grid ---- */
@@ -100,11 +121,11 @@
 <!-- ============================================================ -->
 <div class="atl-section atl-section--tagline">
   <div class="atl-container">
-    <div class="atl-stack-6" style="text-align: center;">
-      <img src="https://rmkcdn.successfactors.com/fbe9912e/b4050d8f-69bd-45ad-b834-7.jpg" alt="" style="width: 100%; height: auto; display: block;">
-      <div class="atl-stack-4" style="max-width: 860px; margin: 0 auto;">
+    <div class="atl-stack-6 atl-center">
+      <img class="atl-img-full" src="https://rmkcdn.successfactors.com/fbe9912e/b4050d8f-69bd-45ad-b834-7.jpg" alt="">
+      <div class="atl-stack-4 atl-tagline__text">
         <p class="atl-label atl-color-red">ZAČINI KARIJERU U ATLANTICU</p>
-        <p class="atl-lead" style="color: var(--atl-red)">Pridružite se timu izvanrednih prodajnih stručnjaka i krenite na put rasta i osobnog razvoja, baš kao naši predani članovi tima koji su pronašli svoju strast i postigli izvanredne uspjehe unutar Atlantic Grupe.</p>
+        <p class="atl-lead atl-color-red">Pridružite se timu izvanrednih prodajnih stručnjaka i krenite na put rasta i osobnog razvoja, baš kao naši predani članovi tima koji su pronašli svoju strast i postigli izvanredne uspjehe unutar Atlantic Grupe.</p>
       </div>
     </div>
   </div>
@@ -116,7 +137,7 @@
 <div class="atl-section atl-section--partners">
   <div class="atl-container">
     <div class="atl-stack-6">
-      <p class="atl-body" style="text-align: center; max-width: 900px; margin: 0 auto; color: var(--atl-dark)">S partnerstvima s globalnim liderima poput MARS-a, Unilevera, Ferrera, Raucha i Johnson &amp; Johnsona, bit ćete u vrhu industrije, a tehnološki napredna radna okolina s visokoregalnim skladištima, robotima i digitalizacijom čini nas pametnim izborom za posao.</p>
+      <p class="atl-body atl-partners__text">S partnerstvima s globalnim liderima poput MARS-a, Unilevera, Ferrera, Raucha i Johnson &amp; Johnsona, bit ćete u vrhu industrije, a tehnološki napredna radna okolina s visokoregalnim skladištima, robotima i digitalizacijom čini nas pametnim izborom za posao.</p>
       <div class="atl-partner-logos">
         <img src="https://rmkcdn.successfactors.com/fbe9912e/56da2a15-4a82-4094-81c0-d.png" alt="Johnson & Johnson">
         <img src="https://rmkcdn.successfactors.com/fbe9912e/f115ea5b-0788-47cd-9ff6-c.png" alt="Unilever">
@@ -132,12 +153,12 @@
 <!-- ============================================================ -->
 <!-- SECTION: Sezona CTA banner                                   -->
 <!-- ============================================================ -->
-<a class="atl-apply-banner" href="https://careers.atlanticgrupa.com/content/Sezona-s-Najboljima/" style="background: var(--atl-red)">
+<a class="atl-apply-banner" href="https://careers.atlanticgrupa.com/content/Sezona-s-Najboljima/">
   <div class="atl-container">
     <div class="atl-apply-banner__inner">
       <div>
-        <p class="atl-label" style="color: var(--atl-white); margin-bottom: var(--atl-sp-1)">SEZONA S NAJBOLJIMA</p>
-        <h2 class="atl-heading-3" style="color: var(--atl-white)">Klikni i pridruži se!</h2>
+        <p class="atl-label atl-color-white atl-mb-1">SEZONA S NAJBOLJIMA</p>
+        <h2 class="atl-heading-3 atl-color-white">Klikni i pridruži se!</h2>
       </div>
       <img class="atl-apply-banner__arrow" src="https://rmkcdn.successfactors.com/fbe9912e/5cb6593c-c364-4ca2-a098-0.png" alt="">
     </div>
@@ -246,11 +267,11 @@
         <a class="atl-btn atl-btn--primary" href="https://www.atlanticgrupa.com/hr/proizvodi-i-distribucija/distribucija/o-distribuciji/">Distribucija</a>
       </div>
       <div>
-        <div style="padding: var(--atl-sp-6) 0;">
+        <div class="atl-stat">
           <p class="atl-stat__number">17</p>
           <p class="atl-stat__label">DISTRIBUCIJSKIH CENTARA</p>
         </div>
-        <div style="padding: var(--atl-sp-6) 0; border-top: 1px solid var(--atl-border);">
+        <div class="atl-stat">
           <p class="atl-stat__number">70 000</p>
           <p class="atl-stat__label">PRODAJNIH MJESTA</p>
         </div>
