@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Okusi izvrsnosti — Atlantic Grupa karijere</title>
+  <!-- PREVIEW ONLY: <head> is not copied to SAP. Fonts are registered by SAP itself. -->
   <style>
     @font-face {
       font-family: 'custom1cdc72a1280c488ba8954';
@@ -18,58 +19,6 @@
       src: url('https://rmkcdn.successfactors.com/fbe9912e/a4cf9070-d1c8-41e2-8b80-9.otf');
     }
     body { margin: 0; }
-
-    /* ---- job link rows ---- */
-    .atl-apply-wrapper { background: var(--atl-bg); }
-    .atl-apply { display: block; text-decoration: none !important; color: inherit; padding: var(--atl-sp-8) 0; }
-    .atl-apply__inner { display: flex; align-items: center; justify-content: space-between; gap: var(--atl-sp-8); }
-    .atl-apply__text { font-family: var(--atl-font-black); font-size: clamp(1.4rem, 1.8vw, 2.4rem); color: var(--atl-red); }
-    .atl-apply__arrow { flex-shrink: 0; }
-
-    /* ---- parallax section ---- */
-    .atl-parallax {
-      position: relative;
-      overflow: hidden;
-      min-height: 400px;
-      display: flex;
-      align-items: center;
-      background-size: cover;
-      background-position: center;
-    }
-    .atl-parallax__content {
-      position: relative;
-      z-index: 2;
-      max-width: 900px;
-      padding: var(--atl-sp-8);
-      text-align: left;
-    }
-    .atl-parallax__heading {
-      color: white;
-      font-size: clamp(2.6rem, 4.8vw, 6rem);
-    }
-
-    /* ---- desktop parallax spacing ---- */
-    @media (min-width: 769px) {
-      .atl-parallax__content {
-        padding-left: var(--atl-sp-16);
-      }
-    }
-
-    /* ---- mobile spacing ---- */
-    @media (max-width: 768px) {
-      .atl-section--intro {
-        padding-bottom: var(--atl-sp-2) !important;
-      }
-      .atl-two-col {
-        gap: var(--atl-sp-4) !important;
-      }
-      .atl-two-col img {
-        padding: var(--atl-sp-3) !important;
-      }
-      .atl-section--content {
-        padding-top: var(--atl-sp-2) !important;
-      }
-    }
   </style>
   <link rel="stylesheet" href="../css/atl-global.css">
 </head>
@@ -96,7 +45,7 @@
 <!-- ============================================================ -->
 <!-- SECTION: Parallax                                             -->
 <!-- ============================================================ -->
-<div class="atl-parallax" style="background-image: url('https://rmkcdn.successfactors.com/fbe9912e/54022ef0-446c-46fc-94be-2.jpg');">
+<div class="atl-parallax" data-mobile-x="left" style="background-image: url('https://rmkcdn.successfactors.com/fbe9912e/54022ef0-446c-46fc-94be-2.jpg');">
   <div class="atl-parallax__content">
     <h2 class="atl-parallax__heading">Razvojni programi dostupni zaposlenicima podijeljeni su u nekoliko područja</h2>
   </div>
@@ -117,8 +66,8 @@
       </div>
 
       <div class="atl-col-12">
-        <div class="atl-two-col" style="gap: var(--atl-sp-8);">
-          <img src="https://rmkcdn.successfactors.com/fbe9912e/7cf35573-1134-4c55-b45e-c.jpg" alt="" style="padding: var(--atl-sp-6);">
+        <div class="atl-two-col atl-two-col--wide">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/7cf35573-1134-4c55-b45e-c.jpg" alt="" class="atl-img-inset">
           <div class="atl-stack-4">
             <h3 class="atl-heading-3">Gradimo autentične lidere</h3>
             <p class="atl-body">Svjesni da se dobri menadžeri razvijaju, a ne rađaju, ulažemo u razvoj kvalitetnih i autentičnih voditelja timova. Atlantic Leader Lab sadrži dva segmenta razvoja:</p>
@@ -136,8 +85,8 @@
       </div>
 
       <div class="atl-col-12">
-        <div class="atl-two-col" style="gap: var(--atl-sp-8);">
-          <img src="https://rmkcdn.successfactors.com/fbe9912e/7a0303bb-bbd0-4ee0-b01d-b.jpg" alt="" style="padding: var(--atl-sp-6);">
+        <div class="atl-two-col atl-two-col--wide">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/7a0303bb-bbd0-4ee0-b01d-b.jpg" alt="" class="atl-img-inset">
           <div class="atl-stack-4">
             <p class="atl-body"><strong>Marketing akademija</strong> — usmjerena na digital i shopper marketing uz produbljivanje znanja u područjima consumer insights-a i medija.</p>
             <p class="atl-body"><strong>Trade akademija</strong> — edukacije kreirane za prodajne eksperte u svrhu jačanja hard i soft vještina te specifičnih radnih kompetencija.</p>
@@ -155,8 +104,8 @@
       </div>
 
       <div class="atl-col-12">
-        <div class="atl-two-col" style="gap: var(--atl-sp-8);">
-          <img src="https://rmkcdn.successfactors.com/fbe9912e/72b8a373-443a-416c-b8a8-6.jpg" alt="" style="padding: var(--atl-sp-6);">
+        <div class="atl-two-col atl-two-col--wide">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/72b8a373-443a-416c-b8a8-6.jpg" alt="" class="atl-img-inset">
           <div class="atl-stack-4">
             <h3 class="atl-heading-3">Atlantic škola za sve</h3>
             <p class="atl-body">Atlantic škola nudi šarenu paletu edukacija i prilika za razvoj svim našim zaposlenicima. Raspored naše škole pruža ponešto za svačije potrebe; od nadogradnje poslovnih vještina poput naprednog MS Office-a, konverzacijskog engleskog ili njemačkog jezika, prezentacijskih vještina ili financija za 'nefinancijaše'. Tu su i one na koje ćete se odvažiti izvan svog ureda poput joge i ostalih oblika vježbanja, posjete našim proizvodnim pogonima ili dana provedenog na terenu s prodajnim poslodavcima.</p>
@@ -172,8 +121,8 @@
       </div>
 
       <div class="atl-col-12">
-        <div class="atl-two-col" style="gap: var(--atl-sp-8);">
-          <img src="https://rmkcdn.successfactors.com/fbe9912e/5adc475b-40e0-43de-ad33-b.jpg" alt="" style="padding: var(--atl-sp-6);">
+        <div class="atl-two-col atl-two-col--wide">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/5adc475b-40e0-43de-ad33-b.jpg" alt="" class="atl-img-inset">
           <div class="atl-stack-4">
             <h3 class="atl-heading-3">Graduate Trainee</h3>
             <p class="atl-body">Graduate Trainee je 12-mjesečni razvojni program u okviru Talent Laba koji novim diplomcima bez iskustva nudi priliku da stasaju u prave profesionalce. Obuhvaća upoznavanje sa svim ključnim aspektima poslovanja Atlantic Grupe i edukacije, dok ključni dio programa podrazumijeva rad u matičnom odjelu gdje polaznici svoja novostečena teorijska znanja i iskustva primjenjuju na svakodnevnim zadacima.</p>
@@ -182,8 +131,8 @@
       </div>
 
 <div class="atl-col-12">
-        <div class="atl-two-col" style="gap: var(--atl-sp-8);">
-          <img src="https://rmkcdn.successfactors.com/fbe9912e/4b4206f9-0a70-43b2-8a5d-e.jpg" alt="" style="padding: var(--atl-sp-6);">
+        <div class="atl-two-col atl-two-col--wide">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/4b4206f9-0a70-43b2-8a5d-e.jpg" alt="" class="atl-img-inset">
           <div class="atl-stack-4">
             <h2 class="atl-heading-3">Adventure</h2>
             <p class="atl-body">Adventure je međunarodni razvojni program za mlade stručnjake i menadžere Atlantic Grupe. Za sve one koji su gladni novih znanja i prilika, Adventure program nudi mogućnost edukacija o timskom radu, upravljanju projektima, financijama te ostalim relevantnim područjima interesa kroz koja sudionici stječu praktična iskustva i bruse svoje talente.</p>
@@ -243,7 +192,7 @@
 <!-- ============================================================ -->
 <div class="atl-section" style="padding-top: var(--atl-sp-8); padding-bottom: var(--atl-sp-8);">
   <div class="atl-container">
-    <div class="atl-two-col" style="gap: var(--atl-sp-8);">
+    <div class="atl-two-col atl-two-col--wide">
       <div class="atl-stack-4">
         <h2 class="atl-heading-2">Priznanja i nagrade</h2>
         <div>
@@ -308,20 +257,20 @@
 <!-- ============================================================ -->
 <script>
 (function() {
-  var el = document.querySelector('.atl-parallax');
-  function onScroll() {
-    var rect = el.getBoundingClientRect();
-    var center = rect.top + rect.height / 2;
+  var els = document.querySelectorAll('.atl-parallax');
+  function update() {
+    var isMobile = window.innerWidth <= 767;
     var viewH = window.innerHeight;
-    var ratio = (center / viewH - 0.5) * 0.8;
-    var isMobile = window.innerWidth <= 768;
-    if (isMobile) {
-      el.style.backgroundPositionX = 'left';
-    }
-    el.style.backgroundPositionY = (50 + ratio * 100) + '%';
+    els.forEach(function(el) {
+      var rect = el.getBoundingClientRect();
+      var ratio = ((rect.top + rect.height / 2) / viewH - 0.5) * 0.8;
+      el.style.backgroundPositionX = (isMobile && el.dataset.mobileX) ? el.dataset.mobileX : '';
+      el.style.backgroundPositionY = (50 + ratio * 100) + '%';
+    });
   }
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
 })();
 </script>
 

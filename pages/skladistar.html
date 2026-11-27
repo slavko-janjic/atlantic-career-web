@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Skladištar — Atlantic Grupa karijere</title>
+  <!-- PREVIEW ONLY: <head> is not copied to SAP. Fonts are registered by SAP itself. -->
   <style>
     @font-face {
       font-family: 'custom1cdc72a1280c488ba8954';
@@ -18,11 +19,6 @@
       src: url('https://rmkcdn.successfactors.com/fbe9912e/a4cf9070-d1c8-41e2-8b80-9.otf');
     }
     body { margin: 0; }
-
-    .atl-perk-list { list-style: none; padding: 0; columns: 2; column-gap: 4rem; }
-    .atl-perk-list li { padding: 1.2rem 0; border-bottom: 1px solid currentColor; break-inside: avoid; }
-    .atl-perk-list li:last-child { border-bottom: none; }
-    @media (max-width: 767px) { .atl-perk-list { columns: 1; } }
   </style>
   <link rel="stylesheet" href="../css/atl-global.css">
 </head>
@@ -32,6 +28,16 @@
 <!-- PAGE: Skladistar                                             -->
 <!-- SAP: copy everything inside <body> into Custom Code         -->
 <!-- ============================================================ -->
+
+<!-- ============================================================ -->
+<!-- PAGE STYLES (page-specific only, shared styles are global) -->
+<!-- ============================================================ -->
+<style>
+    .atl-perk-list { list-style: none; padding: 0; columns: 2; column-gap: 4rem; }
+    .atl-perk-list li { padding: 1.2rem 0; border-bottom: 1px solid currentColor; break-inside: avoid; }
+    .atl-perk-list li:last-child { border-bottom: none; }
+    @media (max-width: 767px) { .atl-perk-list { columns: 1; } }
+</style>
 
 <!-- ============================================================ -->
 <!-- SECTION: Hero Banner                                         -->

@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Farmacia — Atlantic Grupa karijere</title>
+  <!-- PREVIEW ONLY: <head> is not copied to SAP. Fonts are registered by SAP itself. -->
   <style>
     @font-face {
       font-family: 'custom1cdc72a1280c488ba8954';
@@ -20,7 +21,18 @@
     body { margin: 0; }
   </style>
   <link rel="stylesheet" href="../css/atl-global.css">
-  <style>
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- PAGE: Farmacia                                               -->
+<!-- SAP: copy everything inside <body> into Custom Code         -->
+<!-- ============================================================ -->
+
+<!-- ============================================================ -->
+<!-- PAGE STYLES (page-specific only, shared styles are global) -->
+<!-- ============================================================ -->
+<style>
     /* ============================================================ */
     /* FARMACIA THEME                                                */
     /* ============================================================ */
@@ -407,15 +419,7 @@
     .atl-carousel__dot.is-active {
       background: var(--atl-pharma-green);
     }
-  </style>
-</head>
-<body>
-
-<!-- ============================================================ -->
-<!-- PAGE: Farmacia                                               -->
-<!-- SAP: paste <style> block + everything inside <body>         -->
-<!-- into the Custom Code component                              -->
-<!-- ============================================================ -->
+</style>
 
 <!-- ============================================================ -->
 <!-- SECTION: Hero                                                -->
@@ -676,18 +680,22 @@
 <!-- SCRIPT: Parallax                                             -->
 <!-- ============================================================ -->
 <script>
-  (function() {
-    var el = document.querySelector('.atl-parallax');
-    function onScroll() {
+(function() {
+  var els = document.querySelectorAll('.atl-parallax');
+  function update() {
+    var isMobile = window.innerWidth <= 767;
+    var viewH = window.innerHeight;
+    els.forEach(function(el) {
       var rect = el.getBoundingClientRect();
-      var center = rect.top + rect.height / 2;
-      var viewH = window.innerHeight;
-      var ratio = (center / viewH - 0.5) * 0.8;
+      var ratio = ((rect.top + rect.height / 2) / viewH - 0.5) * 0.8;
+      el.style.backgroundPositionX = (isMobile && el.dataset.mobileX) ? el.dataset.mobileX : '';
       el.style.backgroundPositionY = (50 + ratio * 100) + '%';
-    }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-  })();
+    });
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
 </script>
 
 <!-- ============================================================ -->

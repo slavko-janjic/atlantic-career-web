@@ -227,6 +227,24 @@ a {
   color: var(--atl-white);
 }
 
+@media (max-width: 767px) {
+  .atl-section,
+  .atl-section--alt,
+  .atl-section--red {
+    padding-top: var(--atl-sp-6);
+    padding-bottom: var(--atl-sp-6);
+  }
+  .atl-section--intro {
+    padding-bottom: var(--atl-sp-2);
+  }
+  .atl-section--content {
+    padding-top: var(--atl-sp-2);
+  }
+  .atl-section--flush {
+    padding: 0;
+  }
+}
+
 .atl-stack-2 { display: flex; flex-direction: column; gap: var(--atl-sp-2); }
 .atl-stack-4 { display: flex; flex-direction: column; gap: var(--atl-sp-4); }
 .atl-stack-6 { display: flex; flex-direction: column; gap: var(--atl-sp-6); }
@@ -395,12 +413,28 @@ a {
   direction: ltr;
 }
 
+/* Wide gap variant used on content pages */
+.atl-two-col--wide {
+  gap: var(--atl-sp-8);
+}
+
+/* Image with breathing room inside a two-col layout */
+.atl-img-inset {
+  padding: var(--atl-sp-6);
+}
+
 @media (max-width: 767px) {
   .atl-two-col {
     grid-template-columns: 1fr;
   }
   .atl-two-col--reverse {
     direction: ltr;
+  }
+  .atl-two-col--wide {
+    gap: var(--atl-sp-4);
+  }
+  .atl-img-inset {
+    padding: var(--atl-sp-3);
   }
 }
 
@@ -570,6 +604,36 @@ a {
   }
 }
 
+/* ---- atl-apply (job link rows) ---- */
+
+.atl-apply-wrapper {
+  background: var(--atl-bg);
+}
+
+.atl-apply {
+  display: block;
+  text-decoration: none !important;
+  color: inherit;
+  padding: var(--atl-sp-8) 0;
+}
+
+.atl-apply__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--atl-sp-8);
+}
+
+.atl-apply__text {
+  font-family: var(--atl-font-black);
+  font-size: clamp(1.4rem, 1.8vw, 2.4rem);
+  color: var(--atl-red);
+}
+
+.atl-apply__arrow {
+  flex-shrink: 0;
+}
+
 /* ---- atl-cta ---- */
 
 .atl-cta {
@@ -663,6 +727,48 @@ a {
   margin: 0;
 }
 
+/* ---- atl-parallax ----
+   Background position is driven by the shared parallax script.
+   Optional data-mobile-x="left|right" sets horizontal focus on mobile. */
+
+.atl-parallax {
+  position: relative;
+  overflow: hidden;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+}
+
+/* 5% black overlay */
+.atl-parallax--dim::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.05);
+  z-index: 1;
+}
+
+.atl-parallax__content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  padding: var(--atl-sp-8);
+  text-align: left;
+}
+
+.atl-parallax__heading {
+  color: var(--atl-white);
+  font-size: clamp(2.6rem, 4.8vw, 6rem);
+}
+
+@media (min-width: 768px) {
+  .atl-parallax__content {
+    padding-left: var(--atl-sp-16);
+  }
+}
+
 /* ---- atl-role-card ---- */
 
 .atl-role-card {
@@ -724,12 +830,6 @@ a {
 @media (min-width: 768px) {
   .atl-hide-mobile  { display: revert; }
   .atl-hide-desktop { display: none; }
-}
-
-.atl-parallax {
-  height: 80vh;
-  background-size: cover;
-  background-position: center;
 }
 
 .atl-fill-link {

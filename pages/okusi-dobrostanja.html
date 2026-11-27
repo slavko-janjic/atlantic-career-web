@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Okusi dobrostanja — Atlantic Grupa karijere</title>
+  <!-- PREVIEW ONLY: <head> is not copied to SAP. Fonts are registered by SAP itself. -->
   <style>
     @font-face {
       font-family: 'custom1cdc72a1280c488ba8954';
@@ -18,62 +19,6 @@
       src: url('https://rmkcdn.successfactors.com/fbe9912e/a4cf9070-d1c8-41e2-8b80-9.otf');
     }
     body { margin: 0; }
-
-    /* ---- job link rows ---- */
-    .atl-apply-wrapper { background: var(--atl-bg); }
-    .atl-apply { display: block; text-decoration: none !important; color: inherit; padding: var(--atl-sp-8) 0; }
-    .atl-apply__inner { display: flex; align-items: center; justify-content: space-between; gap: var(--atl-sp-8); }
-    .atl-apply__text { font-family: var(--atl-font-black); font-size: clamp(1.4rem, 1.8vw, 2.4rem); color: var(--atl-red); }
-    .atl-apply__arrow { flex-shrink: 0; }
-
-    /* ---- parallax section ---- */
-    .atl-parallax {
-      position: relative;
-      overflow: hidden;
-      min-height: 400px;
-      display: flex;
-      align-items: center;
-      background-size: cover;
-      background-position: center;
-    }
-    .atl-parallax__content {
-      position: relative;
-      z-index: 2;
-      max-width: 900px;
-      padding: var(--atl-sp-8);
-      text-align: left;
-    }
-    .atl-parallax__heading {
-      color: white;
-      font-size: clamp(2.6rem, 4.8vw, 6rem);
-    }
-
-    /* ---- desktop parallax spacing ---- */
-    @media (min-width: 769px) {
-      .atl-parallax__content {
-        padding-left: var(--atl-sp-16);
-      }
-    }
-
-    /* ---- mobile spacing ---- */
-    @media (max-width: 768px) {
-      .atl-section--intro {
-        padding-bottom: var(--atl-sp-2) !important;
-      }
-      .atl-two-col {
-        gap: var(--atl-sp-4) !important;
-      }
-      .atl-two-col img {
-        padding: var(--atl-sp-3) !important;
-      }
-      .atl-section--content {
-        padding-top: var(--atl-sp-2) !important;
-      }
-      .atl-parallax {
-        min-height: 300px;
-        background-attachment: scroll;
-      }
-    }
   </style>
   <link rel="stylesheet" href="../css/atl-global.css">
 </head>
@@ -104,8 +49,8 @@
     <div class="atl-row" style="row-gap: var(--atl-sp-8);">
 
       <div class="atl-col-12">
-        <div class="atl-two-col" style="gap: var(--atl-sp-8);">
-          <img src="https://rmkcdn.successfactors.com/fbe9912e/47c99c60-20fb-4081-85ce-2.jpg" alt="" style="padding: var(--atl-sp-6);">
+        <div class="atl-two-col atl-two-col--wide">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/47c99c60-20fb-4081-85ce-2.jpg" alt="" class="atl-img-inset">
           <div class="atl-stack-4">
             <h2 class="atl-heading-3">Zdravi i sigurni</h2>
             <p class="atl-body">Sigurnost i zaštita svih Atlantikovaca jedno je od temeljnih načela kojih se pridržavamo. Na radnom mjestu imamo opsežne propise sigurnosti koji osiguravaju sigurno okruženje kao i svu zaštitnu opremu za zaposlenike tijekom obavljanja njihovog posla. Kontinuirano uvodimo nove tehnologije koji omogućuju Atlantikovcima da postignu više, uz manje fizičkog naprezanja. Osim toga, svi Atlantikovci su osigurani za slučaj nezgode i ozljede na radu.</p>
@@ -114,8 +59,8 @@
       </div>
 
       <div class="atl-col-12">
-        <div class="atl-two-col" style="gap: var(--atl-sp-8);">
-          <img src="https://rmkcdn.successfactors.com/fbe9912e/e8c82cc5-0773-44c4-9da9-2.jpg" alt="" style="padding: var(--atl-sp-6);">
+        <div class="atl-two-col atl-two-col--wide">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/e8c82cc5-0773-44c4-9da9-2.jpg" alt="" class="atl-img-inset">
           <div class="atl-stack-4">
             <h2 class="atl-heading-3">Besplatan sistematski pregled i podrška mentalnom zdravlju za sve zaposlenike</h2>
             <p class="atl-body">Što za tebe znači 'biti dobro'? Bez obzira na tvoje preferencije, vjerujemo da je briga o vlastitom zdravlju definitivno na tvojoj listi prioriteta. Svjesna važnosti aktivne brige za zdravlje svojih zaposlenika, Atlantic Grupa uvela je besplatne sistematske preglede i zdravstvene sadržaje vezane za zaštitu mentalnog zdravlja. Sveobuhvatni liječnički pregledi obuhvaćaju sve zaposlenike, bez iznimke.</p>
@@ -124,8 +69,8 @@
       </div>
 
       <div class="atl-col-12">
-        <div class="atl-two-col" style="gap: var(--atl-sp-8);">
-          <img src="https://rmkcdn.successfactors.com/fbe9912e/4a5c4476-9551-428b-a8ff-2.jpg" alt="" style="padding: var(--atl-sp-6);">
+        <div class="atl-two-col atl-two-col--wide">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/4a5c4476-9551-428b-a8ff-2.jpg" alt="" class="atl-img-inset">
           <div class="atl-stack-4">
             <h2 class="atl-heading-3">Čuvamo ti leđa</h2>
             <p class="atl-body">Jedinstvena politika solidarnosti pruža pomoć svim našim zaposlenicima koji proživljavaju teške životne trenutke. Tu smo za svoje kolege i njihove obitelji kad im je potpora najpotrebnija. Da navedemo nekoliko primjera, to uključuje pomoć zaposlenicima i njihovim obiteljima u slučaju teških medicinskih slučajeva, nakon prirodnih katastrofa ili teških životnih situacija. Uz to, u suradnji s vanjskim stručnjacima, osiguravamo i pokrivamo troškove anonimne grupne i individualne psihološke pomoći za naše zaposlenike i njihove obitelji.</p>
@@ -134,8 +79,8 @@
       </div>
 
       <div class="atl-col-12">
-        <div class="atl-two-col" style="gap: var(--atl-sp-8);">
-          <img src="https://rmkcdn.successfactors.com/fbe9912e/db9091ad-30ef-4762-be15-d.jpg" alt="" style="padding: var(--atl-sp-6);">
+        <div class="atl-two-col atl-two-col--wide">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/db9091ad-30ef-4762-be15-d.jpg" alt="" class="atl-img-inset">
           <div class="atl-stack-4">
             <h2 class="atl-heading-3">Slobodni dani</h2>
             <p class="atl-body">Svaki Atlantikovac uživa u malom rođendanskom odmoru jer svi imaju <strong>slobodan dan za svoj rođendan</strong> koji mogu iskoristiti u rođendanskom mjesecu. <strong>Slobodan prvi dan škole za roditelje prvašića</strong> prilika je za sve naše zaposlenike da svojim mališanima pruže punu podršku i pažnju kad im je najpotrebnija.</p>
@@ -144,8 +89,8 @@
       </div>
 
       <div class="atl-col-12">
-        <div class="atl-two-col" style="gap: var(--atl-sp-8);">
-          <img src="https://rmkcdn.successfactors.com/fbe9912e/32ad86b3-ef9f-4232-8506-c.jpg" alt="" style="padding: var(--atl-sp-6);">
+        <div class="atl-two-col atl-two-col--wide">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/32ad86b3-ef9f-4232-8506-c.jpg" alt="" class="atl-img-inset">
           <div class="atl-stack-4">
             <h2 class="atl-heading-3">Sportski duh</h2>
             <p class="atl-body">U Atlanticu volimo pobjeđivati, kako na profesionalnom tako i na sportskom terenu. Imamo preko <strong>29 sportskih klubova za više od 13 različitih sportova</strong>. Klubove vode sami zaposlenici, dok ih Atlantic podržava kroz financijsko subvencioniranje i operativnu podršku.</p>
@@ -161,7 +106,7 @@
 <!-- ============================================================ -->
 <!-- SECTION: Parallax                                             -->
 <!-- ============================================================ -->
-<div class="atl-parallax" style="background-image: url('https://rmkcdn.successfactors.com/fbe9912e/91ce96f5-197f-4355-860a-3.jpg');">
+<div class="atl-parallax" data-mobile-x="right" style="background-image: url('https://rmkcdn.successfactors.com/fbe9912e/91ce96f5-197f-4355-860a-3.jpg');">
   <div class="atl-parallax__content">
     <h2 class="atl-parallax__heading">Atlantic je office first, remote friendly organizacija</h2>
   </div>
@@ -179,8 +124,8 @@
       </div>
 
       <div class="atl-col-12">
-        <div class="atl-two-col" style="gap: var(--atl-sp-8);">
-          <img src="https://rmkcdn.successfactors.com/fbe9912e/232f84ea-0621-428e-9636-4.jpg" alt="" style="padding: var(--atl-sp-6);">
+        <div class="atl-two-col atl-two-col--wide">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/232f84ea-0621-428e-9636-4.jpg" alt="" class="atl-img-inset">
           <div class="atl-stack-4">
             <h2 class="atl-heading-3">Model "Fonda dana" &amp; dan kada smo svi na okupu</h2>
             <p class="atl-body">Ravnoteža poslovnog i privatnog života nam je važna, stoga smo odlučili uvesti fleksibilne oblike rada kao standard, a ne iznimku.</p>
@@ -190,8 +135,8 @@
       </div>
 
       <div class="atl-col-12">
-        <div class="atl-two-col" style="gap: var(--atl-sp-8);">
-          <img src="https://rmkcdn.successfactors.com/fbe9912e/7be2c3e8-5db3-4fa9-a9e4-2.jpg" alt="" style="padding: var(--atl-sp-6);">
+        <div class="atl-two-col atl-two-col--wide">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/7be2c3e8-5db3-4fa9-a9e4-2.jpg" alt="" class="atl-img-inset">
           <div class="atl-stack-4">
             <h2 class="atl-heading-3">Anchor Day – "Idemo se danas vidjeti uživo"</h2>
             <p class="atl-body">Fleksibilne oblike rada upotpunili smo danom kada smo svi zajedno, i taj dan zovemo „Anchor Day". Riječ je o rutinskoj praksi koja nas podsjeća da dugoročno ništa ne može zamijeniti suradnju uživo. Na taj dan se podrazumijeva da svi pozvani rade i održavaju sastanke na istoj lokaciji.</p>
@@ -251,7 +196,7 @@
 <!-- ============================================================ -->
 <div class="atl-section" style="padding-top: var(--atl-sp-8); padding-bottom: var(--atl-sp-8);">
   <div class="atl-container">
-    <div class="atl-two-col" style="gap: var(--atl-sp-8);">
+    <div class="atl-two-col atl-two-col--wide">
       <div class="atl-stack-4">
         <h2 class="atl-heading-2">Učenje i razvoj</h2>
         <div>
@@ -299,22 +244,22 @@
 <!-- SCRIPT: Parallax                                             -->
 <!-- ============================================================ -->
 <script>
-  (function() {
-    var el = document.querySelector('.atl-parallax');
-    function onScroll() {
+(function() {
+  var els = document.querySelectorAll('.atl-parallax');
+  function update() {
+    var isMobile = window.innerWidth <= 767;
+    var viewH = window.innerHeight;
+    els.forEach(function(el) {
       var rect = el.getBoundingClientRect();
-      var center = rect.top + rect.height / 2;
-      var viewH = window.innerHeight;
-      var ratio = (center / viewH - 0.5) * 0.8;
-      var isMobile = window.innerWidth <= 768;
-      if (isMobile) {
-        el.style.backgroundPositionX = 'right';
-      }
+      var ratio = ((rect.top + rect.height / 2) / viewH - 0.5) * 0.8;
+      el.style.backgroundPositionX = (isMobile && el.dataset.mobileX) ? el.dataset.mobileX : '';
       el.style.backgroundPositionY = (50 + ratio * 100) + '%';
-    }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-  })();
+    });
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
 </script>
 
 <!-- ============================================================ -->
