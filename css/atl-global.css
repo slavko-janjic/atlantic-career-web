@@ -538,9 +538,15 @@ a {
   }
 }
 
-/* Wide text column + narrow media column (kept side by side on mobile) */
+/* Wide text column + narrow media column; stacks on mobile */
 .atl-two-col--2-1 {
   grid-template-columns: 2fr 1fr;
+}
+
+@media (max-width: 767px) {
+  .atl-two-col--2-1 {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ---- atl-avatar (round portrait) ---- */
@@ -550,6 +556,12 @@ a {
   max-width: 280px;
   width: 100%;
   margin-left: auto;
+}
+
+@media (max-width: 767px) {
+  .atl-avatar {
+    margin-right: auto;
+  }
 }
 
 /* ---- atl-btn-row (several buttons side by side) ---- */
