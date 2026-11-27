@@ -5,6 +5,15 @@
 **Pages in scope:** Benefiti, Okusi-* (6), Rad-u-Atlanticu, Farmacia, Sezona, Kako-zaposljavamo  
 **Out of scope:** Header, SAP job listing components
 
+> **Update 2026-11-27 — current state supersedes parts of this spec.**
+> The living reference is `catalog.html` (every section with live preview, copy-paste code and delivery steps). Changes since this spec:
+> - **Everything shared lives in `atl-global.css`.** Page `<head>` blocks are preview-only and are never copied to SAP.
+> - **Page-specific CSS**, when unavoidable, sits in a `<style>` block at the top of `<body>` (currently only Prodaja).
+> - **Farmacia no longer has page CSS.** Its theme is the scoped `.atl-theme-pharma` section at the end of `atl-global.css`; Farmacia pages wrap all content in `<div class="atl-theme-pharma">`.
+> - **No inline `style=""`** except content images (`background-image`). Tweaks use utility classes (`atl-color-*`, `atl-mt-*`, `atl-mb-*`, `atl-img-*`).
+> - **Breakpoints are 767/768px** everywhere; sections use 48px vertical padding on mobile.
+> - **Scripts (parallax, accordion, carousel)** go at the bottom of `<body>`; the parallax script is shared and reads `data-mobile-x`.
+
 ---
 
 ## Context

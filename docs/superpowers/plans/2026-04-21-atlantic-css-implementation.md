@@ -1,5 +1,7 @@
 # Atlantic Career Web — CSS System Implementation Plan
 
+> **Historical (completed April 2026).** Kept for reference only; do not execute. Several details are out of date (Farmacia page CSS, `preview.html`, SAP checklist). See the update note in `docs/superpowers/specs/2026-04-21-atlantic-css-design.md` and use `catalog.html` as the current reference.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Replace the current scattered, duplicated CSS across all Atlantic career portal pages with a single systematic `atl-global.css` file and rewritten per-page HTML using the new `atl-` component classes.
