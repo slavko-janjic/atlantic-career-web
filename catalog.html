@@ -129,16 +129,27 @@
   <!-- ========================================================== -->
   <section class="cat-entry" id="hero-split" data-snippet="tpl-hero-split">
     <div class="cat-entry__head"><h2 class="cat-entry__title">Hero — split</h2><span class="cat-entry__classes">.atl-hero.atl-hero--split</span></div>
-    <p class="cat-entry__desc">Text left, cut-out image right. Set the background colour inline to match the photo. On mobile the image moves above the text.</p>
+    <p class="cat-entry__desc">Text left, cut-out image right; on mobile the image moves above the text. Background variants: default light grey, <code>atl-hero--grey</code>, <code>atl-hero--dark</code> (white text), <code>atl-hero--bleed</code> (white, no padding, image first and pinned bottom-left). Farmacia pages add <code>atl-hero--pharma</code> / <code>--pharma-light</code> in their page styles.</p>
   </section>
   <template id="tpl-hero-split">
 <!-- SECTION: Hero -->
-<div class="atl-hero atl-hero--split" style="background-color: #E8E8E8">
+<div class="atl-hero atl-hero--split atl-hero--grey">
   <div class="atl-hero__content">
     <h1 class="atl-heading-1">Tražimo kreatore novih ideja i okusa!</h1>
   </div>
   <div class="atl-hero__image">
     <img src="https://rmkcdn.successfactors.com/fbe9912e/0fcc274c-6457-4bb1-ba1f-9.jpg" alt="Kreatori ideja">
+  </div>
+</div>
+
+<!-- SECTION: Hero (dark) -->
+<div class="atl-hero atl-hero--split atl-hero--dark">
+  <div class="atl-hero__content">
+    <h2 class="atl-heading-1">Vrijednosti koje vrijede!</h2>
+    <p class="atl-body">Njegujući otvorenost ka novim idejama, nezasitnu strast za boljim, iz dana u dan, zajedno rastemo.</p>
+  </div>
+  <div class="atl-hero__image">
+    <img src="https://rmkcdn.successfactors.com/fbe9912e/e8f369fa-d713-485b-8c5c-8.jpg" alt="">
   </div>
 </div>
   </template>

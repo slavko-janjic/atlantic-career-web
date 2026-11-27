@@ -400,6 +400,38 @@ a {
   }
 }
 
+/* ---- atl-hero colour variants ---- */
+
+.atl-hero--grey {
+  background-color: #E8E8E8;
+}
+
+.atl-hero--dark {
+  background-color: #67737C;
+}
+
+.atl-hero--dark h1,
+.atl-hero--dark h2,
+.atl-hero--dark .atl-body,
+.atl-hero--dark .atl-lead {
+  color: var(--atl-white);
+}
+
+/* ---- atl-hero--bleed (white, no padding, image pinned to bottom-left) ---- */
+
+.atl-hero--bleed {
+  background-color: var(--atl-white);
+  padding: 0;
+}
+
+.atl-hero--bleed .atl-hero__image {
+  justify-content: flex-start;
+}
+
+.atl-hero--bleed .atl-hero__image img {
+  object-position: left bottom;
+}
+
 /* ---- atl-btn ---- */
 
 .atl-btn {
