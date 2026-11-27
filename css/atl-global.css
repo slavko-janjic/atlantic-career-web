@@ -623,8 +623,8 @@ a {
   display: none;
   padding: 0 0 24px;
   font-family: var(--atl-font-book);
-  font-size: clamp(1rem, 1.2vw, 1.6rem);
-  line-height: 1.7;
+  font-size: clamp(1rem, 1.2vw, 1.2rem);
+  line-height: 1.4;
   color: var(--atl-dark);
   border-bottom: 1px solid rgba(51, 51, 51, 0.2);
 }
@@ -987,6 +987,451 @@ a {
   height: 100%;
   width: 100%;
   text-decoration: none !important;
+}
+
+/* === THEME: FARMACIA ===
+   Wrap the whole Custom Code of a Farmacia page in <div class="atl-theme-pharma">.
+   Everything below is scoped to that wrapper and switches the accent to green. */
+
+.atl-theme-pharma {
+  --atl-accent: #23BE55;
+  --atl-pharma-green: #23BE55;
+  --atl-pharma-grey: #F1F4F7;
+}
+
+/* ---- hero: green Farmacia variant ---- */
+.atl-theme-pharma .atl-hero--pharma {
+  background-color: var(--atl-pharma-green);
+}
+
+.atl-theme-pharma .atl-hero--pharma h1,
+.atl-theme-pharma .atl-hero--pharma .atl-label {
+  color: var(--atl-white);
+}
+
+/* ---- responsibilities list ---- */
+.atl-theme-pharma .atl-responsibilities {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 var(--atl-sp-8);
+}
+
+.atl-theme-pharma .atl-responsibilities li {
+  padding: 1.6rem 0;
+  border-top: 1px solid var(--atl-pharma-green);
+}
+
+@media (max-width: 767px) {
+  .atl-theme-pharma .atl-responsibilities {
+    grid-template-columns: 1fr;
+  }
+
+  .atl-theme-pharma .atl-two-col {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.atl-theme-pharma .atl-section--locations {
+  padding-top: var(--atl-sp-4);
+  padding-bottom: var(--atl-sp-4);
+}
+
+.atl-theme-pharma .atl-section--why {
+  background: var(--atl-pharma-green);
+}
+
+/* ---- hero: light Farmacia variant ---- */
+.atl-theme-pharma .atl-hero--pharma-light {
+  background-color: var(--atl-pharma-grey);
+}
+
+.atl-theme-pharma .atl-hero--pharma-light h1 {
+  color: var(--atl-dark);
+}
+
+/* ---- atl-intro (Farmacia hero) ---- */
+.atl-theme-pharma .atl-intro {
+  background: var(--atl-pharma-grey);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 90vh;
+  padding: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.atl-theme-pharma .atl-intro__container {
+  width: 80vw;
+  max-width: var(--atl-container-max);
+  display: flex;
+  align-items: stretch;
+  gap: var(--atl-sp-8);
+  height: 100%;
+}
+
+.atl-theme-pharma .atl-intro__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--atl-sp-2);
+  padding: var(--atl-sp-12) 0;
+}
+
+.atl-theme-pharma .atl-intro__image {
+  width: 50%;
+  flex-shrink: 0;
+  display: flex;
+  align-items: flex-end;
+}
+
+.atl-theme-pharma .atl-intro__image img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 1024px) {
+  .atl-theme-pharma .atl-intro {
+    min-height: auto;
+    padding: var(--atl-sp-8) 0;
+  }
+
+  .atl-theme-pharma .atl-intro__container {
+    flex-direction: column;
+    align-items: center;
+    width: 90vw;
+  }
+
+  .atl-theme-pharma .atl-intro__image {
+    width: 100%;
+  }
+}
+
+/* ---- atl-categories (2x2 grid of category links) ---- */
+.atl-theme-pharma .atl-categories {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--atl-sp-8);
+  padding: var(--atl-sp-12) 10vw;
+  max-width: var(--atl-container-max);
+  margin: 0 auto;
+}
+
+@media (max-width: 767px) {
+  .atl-theme-pharma .atl-categories {
+    grid-template-columns: 1fr;
+    padding: var(--atl-sp-8) var(--atl-sp-4);
+  }
+}
+
+.atl-theme-pharma .atl-category {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  text-decoration: none !important;
+  color: inherit;
+  transition: transform 0.1s ease;
+  gap: var(--atl-sp-4);
+}
+
+.atl-theme-pharma .atl-category:hover {
+  transform: scale(1.02);
+}
+
+.atl-theme-pharma .atl-category img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+}
+
+.atl-theme-pharma .atl-category__title {
+  font-family: var(--atl-font-black);
+  font-size: clamp(1.8rem, 2.5vw, 3rem);
+  color: var(--atl-pharma-green);
+}
+
+/* ---- atl-section--about (why Farmacia) ---- */
+.atl-theme-pharma .atl-section--about strong {
+  color: var(--atl-pharma-green);
+  font-family: var(--atl-font-black);
+}
+
+/* ---- atl-section--benefits (perks grid, grey bg) ---- */
+.atl-theme-pharma .atl-section--benefits {
+  background: var(--atl-pharma-grey);
+}
+
+.atl-theme-pharma .atl-benefits__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--atl-sp-8);
+}
+
+@media (max-width: 767px) {
+  .atl-theme-pharma .atl-benefits__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.atl-theme-pharma .atl-benefits__column-title {
+  font-family: var(--atl-font-black);
+  font-size: clamp(1.6rem, 2vw, 2.2rem);
+  color: var(--atl-pharma-green);
+  margin: 0 0 var(--atl-sp-4);
+  line-height: 1.2;
+}
+
+.atl-theme-pharma .atl-benefits__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--atl-sp-3);
+}
+
+/* ---- atl-perk-item (icon + text row) ---- */
+.atl-theme-pharma .atl-perk-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--atl-sp-2);
+}
+
+.atl-theme-pharma .atl-perk-item img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.atl-theme-pharma .atl-perk-item span {
+  font-family: var(--atl-font-book);
+  font-size: clamp(1rem, 1.2vw, 1.4rem);
+  color: var(--atl-dark);
+  line-height: 1.6;
+}
+
+/* ---- atl-section--roles (job role pairs) ---- */
+.atl-theme-pharma .atl-roles__item {
+  display: flex;
+  align-items: center;
+  gap: var(--atl-sp-8);
+}
+
+.atl-theme-pharma .atl-roles__item img {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+}
+
+.atl-theme-pharma .atl-roles__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--atl-sp-3);
+}
+
+@media (max-width: 1024px) {
+  .atl-theme-pharma .atl-roles__item {
+    flex-direction: column;
+  }
+}
+
+/* ---- atl-apply (application CTA row) ---- */
+.atl-theme-pharma .atl-apply-wrapper {
+  background: var(--atl-pharma-grey);
+}
+
+.atl-theme-pharma .atl-apply {
+  display: block;
+  text-decoration: none !important;
+  color: inherit;
+  padding: var(--atl-sp-8) 0;
+}
+
+.atl-theme-pharma .atl-apply__container {
+  max-width: var(--atl-container-max);
+  margin: 0 auto;
+  padding: 0 var(--atl-gap);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--atl-sp-8);
+}
+
+.atl-theme-pharma .atl-apply__text {
+  font-family: var(--atl-font-black);
+  font-size: clamp(1.4rem, 1.8vw, 2.4rem);
+  color: var(--atl-dark);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--atl-sp-1);
+}
+
+.atl-theme-pharma .atl-apply__text .atl-apply__email {
+  color: var(--atl-pharma-green);
+  text-decoration: underline;
+}
+
+.atl-theme-pharma .atl-apply__arrow img {
+  max-height: 48px;
+  width: auto;
+  transition: opacity 0.2s ease;
+}
+
+.atl-theme-pharma .atl-apply:hover .atl-apply__arrow img {
+  opacity: 0.7;
+}
+
+@media (max-width: 767px) {
+  .atl-theme-pharma .atl-apply {
+    padding: var(--atl-sp-4) 0;
+  }
+
+  .atl-theme-pharma .atl-apply__container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--atl-sp-2);
+  }
+
+  .atl-theme-pharma .atl-apply__text {
+    font-size: 1.4rem;
+  }
+}
+
+/* ---- atl-pharma-logos ---- */
+.atl-theme-pharma .atl-pharma-logos {
+  padding: var(--atl-sp-8) 0 0;
+}
+
+.atl-theme-pharma .atl-pharma-logos__container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--atl-sp-8);
+  max-width: 80vw;
+  margin: 0 auto;
+}
+
+.atl-theme-pharma .atl-pharma-logos__container img {
+  max-height: 64px;
+  width: auto;
+}
+
+@media (max-width: 767px) {
+  .atl-theme-pharma .atl-pharma-logos__container {
+    flex-direction: column;
+    gap: var(--atl-sp-4);
+  }
+}
+
+/* ---- atl-carousel (testimonial carousel) ---- */
+.atl-theme-pharma .atl-carousel {
+  padding: var(--atl-sp-12) 0;
+  overflow: hidden;
+}
+
+.atl-theme-pharma .atl-carousel__track {
+  display: flex;
+  transition: transform 0.4s ease;
+}
+
+.atl-theme-pharma .atl-carousel__slide {
+  min-width: 100%;
+  box-sizing: border-box;
+  padding: 0 10vw;
+}
+
+.atl-theme-pharma .atl-carousel__slide-inner {
+  display: flex;
+  align-items: center;
+  gap: var(--atl-sp-8);
+  max-width: var(--atl-container-max);
+  margin: 0 auto;
+}
+
+.atl-theme-pharma .atl-carousel__slide-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--atl-sp-3);
+}
+
+.atl-theme-pharma .atl-carousel__slide-image {
+  width: 280px;
+  flex-shrink: 0;
+}
+
+.atl-theme-pharma .atl-carousel__slide-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+@media (max-width: 767px) {
+  .atl-theme-pharma .atl-carousel__slide-inner {
+    flex-direction: column;
+  }
+
+  .atl-theme-pharma .atl-carousel__slide-image {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+.atl-theme-pharma .atl-carousel__nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--atl-sp-4);
+  margin-top: var(--atl-sp-6);
+}
+
+.atl-theme-pharma .atl-carousel__prev,
+.atl-theme-pharma .atl-carousel__next {
+  background: none;
+  border: 1px solid var(--atl-border);
+  cursor: pointer;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.atl-theme-pharma .atl-carousel__prev:hover,
+.atl-theme-pharma .atl-carousel__next:hover {
+  background: var(--atl-pharma-grey);
+}
+
+.atl-theme-pharma .atl-carousel__dots {
+  display: flex;
+  gap: var(--atl-sp-2);
+}
+
+.atl-theme-pharma .atl-carousel__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: none;
+  background: var(--atl-border);
+  cursor: pointer;
+  padding: 0;
+}
+
+.atl-theme-pharma .atl-carousel__dot.is-active {
+  background: var(--atl-pharma-green);
 }
 
 /* === LANGUAGE OVERRIDES ===

@@ -29,63 +29,8 @@
 <!-- SAP: copy everything inside <body> into Custom Code         -->
 <!-- ============================================================ -->
 
-<!-- ============================================================ -->
-<!-- PAGE STYLES (page-specific only, shared styles are global) -->
-<!-- ============================================================ -->
-<style>
-    /* ============================================================ */
-    /* FARMACIA THEME                                                */
-    /* ============================================================ */
+<div class="atl-theme-pharma">
 
-    :root {
-      --atl-accent: #23BE55;
-      --atl-pharma-green: #23BE55;
-      --atl-pharma-grey: #F1F4F7;
-    }
-
-    /* ---- hero: green Farmacia variant ---- */
-    .atl-hero--pharma {
-      background-color: var(--atl-pharma-green);
-    }
-
-    .atl-hero--pharma h1,
-    .atl-hero--pharma .atl-label {
-      color: var(--atl-white);
-    }
-
-    /* ---- responsibilities list ---- */
-    .atl-responsibilities {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0 var(--atl-sp-8);
-    }
-
-    .atl-responsibilities li {
-      padding: 1.6rem 0;
-      border-top: 1px solid var(--atl-pharma-green);
-    }
-
-    @media (max-width: 767px) {
-      .atl-responsibilities {
-        grid-template-columns: 1fr;
-      }
-      .atl-two-col {
-        grid-template-columns: 1fr !important;
-      }
-    }
-
-    .atl-section--locations {
-      padding-top: var(--atl-sp-4);
-      padding-bottom: var(--atl-sp-4);
-    }
-
-    .atl-section--why {
-      background: var(--atl-pharma-green);
-    }
-</style>
 
 <!-- ============================================================ -->
 <!-- DECORATION: Circle illustration                              -->
@@ -224,5 +169,6 @@
   </div>
 </footer>
 
+</div>
 </body>
 </html>

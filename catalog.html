@@ -103,7 +103,8 @@
     <ol>
       <li><code>css/atl-global.css</code> → Career Site Builder → <strong>Global CSS</strong> (whole site). All shared styles live here.</li>
       <li>Each <code>pages/*.html</code> → that page's <strong>Custom Code</strong> component. Copy <strong>only what is inside <code>&lt;body&gt;</code></strong>; the <code>&lt;head&gt;</code> is for local preview only.</li>
-      <li>Page-specific CSS goes in a <code>&lt;style&gt;</code> block at the <strong>top of <code>&lt;body&gt;</code></strong> (see Farmacia, Prodaja). Keep it small; anything used on two pages belongs in global CSS.</li>
+      <li>Page-specific CSS goes in a <code>&lt;style&gt;</code> block at the <strong>top of <code>&lt;body&gt;</code></strong> (see Prodaja). Keep it small; anything used on two pages belongs in global CSS.</li>
+      <li>Farmacia pages wrap all their content in <code>&lt;div class="atl-theme-pharma"&gt;</code>. That switches the accent to green and enables the Farmacia components defined in global CSS.</li>
       <li>Scripts (parallax, accordion, carousel) go at the <strong>bottom of <code>&lt;body&gt;</code></strong>, once per page.</li>
       <li>After changing global CSS, re-paste global CSS and every changed page together.</li>
     </ol>
