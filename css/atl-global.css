@@ -1462,7 +1462,9 @@ a {
     flex-direction: column;
   }
 
+  /* Portrait above the quote on mobile */
   .atl-theme-pharma .atl-carousel__slide-image {
+    order: -1;
     width: 100%;
     max-width: 300px;
   }
