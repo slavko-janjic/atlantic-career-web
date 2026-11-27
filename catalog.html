@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="hr-HR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Section Catalog — Atlantic Grupa karijere</title>
+  <!-- PREVIEW ONLY: this catalog is a reference, nothing here is copied to SAP as-is. -->
+  <style>
+    @font-face {
+      font-family: 'custom1cdc72a1280c488ba8954';
+      src: url('https://rmkcdn.successfactors.com/fbe9912e/1cdc72a1-280c-488b-a895-4.otf');
+    }
+    @font-face {
+      font-family: 'custom7a590e3d1f3945ba91932';
+      src: url('https://rmkcdn.successfactors.com/fbe9912e/7a590e3d-1f39-45ba-9193-2.otf');
+    }
+    @font-face {
+      font-family: 'customa4cf9070d1c841e28b809';
+      src: url('https://rmkcdn.successfactors.com/fbe9912e/a4cf9070-d1c8-41e2-8b80-9.otf');
+    }
+    body { margin: 0; background: #fafafa; }
+  </style>
+  <link rel="stylesheet" href="css/atl-global.css">
+  <style>
+    /* Catalog chrome — not part of atl-global.css */
+    .cat-layout { display: grid; grid-template-columns: 240px 1fr; min-height: 100vh; }
+    .cat-nav {
+      position: sticky; top: 0; height: 100vh; overflow-y: auto;
+      padding: 24px 20px; background: #fff; border-right: 1px solid var(--atl-border);
+      font-family: var(--atl-font-book); font-size: 14px;
+    }
+    .cat-nav h1 { font-size: 18px; margin: 0 0 4px; }
+    .cat-nav p { margin: 0 0 20px; color: #888; font-size: 12px; }
+    .cat-nav a { display: block; padding: 5px 0; color: var(--atl-dark); text-decoration: none; }
+    .cat-nav a:hover { color: var(--atl-red); }
+    .cat-nav .cat-group { margin: 16px 0 4px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: #999; }
+    .cat-main { min-width: 0; padding: 32px 0 120px; }
+    .cat-entry { margin: 0 32px 72px; scroll-margin-top: 24px; }
+    .cat-entry__head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 8px; }
+    .cat-entry__title { font-family: var(--atl-font-black); font-size: 22px; color: var(--atl-dark); margin: 0; }
+    .cat-entry__classes { font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: #888; }
+    .cat-entry__desc { font-family: var(--atl-font-book); font-size: 15px; line-height: 1.5; color: #555; margin: 0 0 16px; max-width: 760px; }
+    .cat-entry__desc code, .cat-intro code { font-family: ui-monospace, Consolas, monospace; font-size: 13px; background: #eee; padding: 1px 5px; border-radius: 3px; }
+    .cat-preview { background: #fff; border: 1px solid var(--atl-border); border-radius: 6px 6px 0 0; overflow: hidden; }
+    .cat-code { position: relative; background: #1e1e1e; border-radius: 0 0 6px 6px; }
+    .cat-code pre {
+      margin: 0; padding: 20px; max-height: 320px; overflow: auto;
+      font-family: ui-monospace, Consolas, monospace; font-size: 12px; line-height: 1.55; color: #d4d4d4; white-space: pre;
+    }
+    .cat-code--only { border-radius: 6px; }
+    .cat-copy {
+      position: absolute; top: 10px; right: 10px; z-index: 1;
+      font-family: var(--atl-font-medium); font-size: 12px; padding: 6px 12px;
+      border: 1px solid #555; border-radius: 4px; background: #2d2d2d; color: #eee; cursor: pointer;
+    }
+    .cat-copy:hover { background: #3a3a3a; }
+    .cat-intro { margin: 0 32px 56px; padding: 24px 28px; background: #fff; border: 1px solid var(--atl-border); border-radius: 6px; font-family: var(--atl-font-book); font-size: 15px; line-height: 1.6; color: #444; max-width: 900px; }
+    .cat-intro h2 { font-family: var(--atl-font-black); font-size: 20px; color: var(--atl-dark); margin: 0 0 12px; }
+    .cat-intro ol { margin: 0; padding-left: 20px; }
+    .cat-intro li { margin-bottom: 6px; }
+    @media (max-width: 900px) {
+      .cat-layout { grid-template-columns: 1fr; }
+      .cat-nav { position: static; height: auto; border-right: none; border-bottom: 1px solid var(--atl-border); }
+      .cat-entry, .cat-intro { margin-left: 16px; margin-right: 16px; }
+    }
+  </style>
+</head>
+<body>
+<div class="cat-layout">
+
+<nav class="cat-nav">
+  <h1>Section Catalog</h1>
+  <p>Copy-paste building blocks for SAP Custom Code</p>
+  <a href="#delivery">How to deliver</a>
+  <div class="cat-group">Page top</div>
+  <a href="#intro">Intro</a>
+  <a href="#hero-split">Hero — split</a>
+  <a href="#parallax">Parallax</a>
+  <div class="cat-group">Content</div>
+  <a href="#text-block">Text blocks</a>
+  <a href="#two-col">Two columns</a>
+  <a href="#value-video">Text + video</a>
+  <a href="#testimonials">Testimonials</a>
+  <a href="#accordion">Accordion (FAQ)</a>
+  <a href="#role-cards">Role cards</a>
+  <div class="cat-group">Page bottom</div>
+  <a href="#next">Next page teaser</a>
+  <a href="#jobs">Jobs block</a>
+  <a href="#apply-banner">Apply banner</a>
+  <a href="#footer">Footer</a>
+  <div class="cat-group">Scripts</div>
+  <a href="#script-parallax">Parallax script</a>
+  <a href="#script-accordion">Accordion script</a>
+</nav>
+
+<main class="cat-main">
+
+  <div class="cat-intro" id="delivery">
+    <h2>How to deliver a page to SAP</h2>
+    <ol>
+      <li><code>css/atl-global.css</code> → Career Site Builder → <strong>Global CSS</strong> (whole site). All shared styles live here.</li>
+      <li>Each <code>pages/*.html</code> → that page's <strong>Custom Code</strong> component. Copy <strong>only what is inside <code>&lt;body&gt;</code></strong>; the <code>&lt;head&gt;</code> is for local preview only.</li>
+      <li>Page-specific CSS goes in a <code>&lt;style&gt;</code> block at the <strong>top of <code>&lt;body&gt;</code></strong> (see Farmacia, Prodaja). Keep it small; anything used on two pages belongs in global CSS.</li>
+      <li>Scripts (parallax, accordion, carousel) go at the <strong>bottom of <code>&lt;body&gt;</code></strong>, once per page.</li>
+      <li>After changing global CSS, re-paste global CSS and every changed page together.</li>
+    </ol>
+  </div>
+
+  <!-- ========================================================== -->
+  <section class="cat-entry" id="intro" data-snippet="tpl-intro">
+    <div class="cat-entry__head"><h2 class="cat-entry__title">Intro</h2><span class="cat-entry__classes">.atl-section--intro</span></div>
+    <p class="cat-entry__desc">Page title and lead paragraph. On mobile it sits tight against a following <code>.atl-section--content</code>.</p>
+  </section>
+  <template id="tpl-intro">
+<!-- SECTION: Intro -->
+<div class="atl-section atl-section--intro">
+  <div class="atl-container">
+    <div class="atl-stack-4">
+      <h1 class="atl-heading-1">Učenje i razvoj</h1>
+      <p class="atl-lead">Slijedimo tvoje apetite! Ostvari pun potencijal uz horizontalan razvoj karijere, brojne edukacije i mentorstva.</p>
+    </div>
+  </div>
+</div>
+  </template>
+
+  <!-- ========================================================== -->
+  <section class="cat-entry" id="hero-split" data-snippet="tpl-hero-split">
+    <div class="cat-entry__head"><h2 class="cat-entry__title">Hero — split</h2><span class="cat-entry__classes">.atl-hero.atl-hero--split</span></div>
+    <p class="cat-entry__desc">Text left, cut-out image right. Set the background colour inline to match the photo. On mobile the image moves above the text.</p>
+  </section>
+  <template id="tpl-hero-split">
+<!-- SECTION: Hero -->
+<div class="atl-hero atl-hero--split" style="background-color: #E8E8E8">
+  <div class="atl-hero__content">
+    <h1 class="atl-heading-1">Tražimo kreatore novih ideja i okusa!</h1>
+  </div>
+  <div class="atl-hero__image">
+    <img src="https://rmkcdn.successfactors.com/fbe9912e/0fcc274c-6457-4bb1-ba1f-9.jpg" alt="Kreatori ideja">
+  </div>
+</div>
+  </template>
+
+  <!-- ========================================================== -->
+  <section class="cat-entry" id="parallax" data-snippet="tpl-parallax">
+    <div class="cat-entry__head"><h2 class="cat-entry__title">Parallax</h2><span class="cat-entry__classes">.atl-parallax · --dim · __content · __heading</span></div>
+    <p class="cat-entry__desc">Full-width image band. Add <code>atl-parallax--dim</code> for a 5% black overlay. <code>data-mobile-x="left"</code> or <code>"right"</code> keeps the subject in frame on phones. Text is optional. Needs the <a href="#script-parallax">parallax script</a> at the bottom of the page.</p>
+  </section>
+  <template id="tpl-parallax">
+<!-- SECTION: Parallax (with text) -->
+<div class="atl-parallax" data-mobile-x="left" style="background-image: url('https://rmkcdn.successfactors.com/fbe9912e/54022ef0-446c-46fc-94be-2.jpg');">
+  <div class="atl-parallax__content">
+    <h2 class="atl-heading-1 atl-parallax__heading">Razvojni programi dostupni zaposlenicima podijeljeni su u nekoliko područja</h2>
+  </div>
+</div>
+
+<!-- SECTION: Parallax (image only, dimmed) -->
+<div class="atl-parallax atl-parallax--dim" style="background-image: url('https://rmkcdn.successfactors.com/fbe9912e/5e867755-f9cc-45de-9709-0.jpg');"></div>
+  </template>
+
+  <!-- ========================================================== -->
+  <section class="cat-entry" id="text-block" data-snippet="tpl-text-block">
+    <div class="cat-entry__head"><h2 class="cat-entry__title">Text blocks</h2><span class="cat-entry__classes">.atl-section--content · .atl-row--spaced</span></div>
+    <p class="cat-entry__desc">Stacked heading + text blocks. Use <code>atl-heading-2</code> + <code>atl-lead</code> for programme titles, <code>atl-heading-3</code> + <code>atl-body</code> for regular copy.</p>
+  </section>
+  <template id="tpl-text-block">
+<!-- SECTION: Content -->
+<div class="atl-section atl-section--content">
+  <div class="atl-container">
+    <div class="atl-row atl-row--spaced">
+
+      <div class="atl-col-12">
+        <div class="atl-stack-4">
+          <h2 class="atl-heading-2">Leader Lab</h2>
+          <p class="atl-lead">Programi namijenjeni razvoju liderskih kompetencija.</p>
+        </div>
+      </div>
+
+      <div class="atl-col-12">
+        <div class="atl-stack-4">
+          <h2 class="atl-heading-3">Naš pristup bivšim članovima tima</h2>
+          <p class="atl-body">Mi u Atlanticu razumijemo da u karijeri često može doći do neočekivanih zaokreta.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+  </template>
+
+  <!-- ========================================================== -->
+  <section class="cat-entry" id="two-col" data-snippet="tpl-two-col">
+    <div class="cat-entry__head"><h2 class="cat-entry__title">Two columns</h2><span class="cat-entry__classes">.atl-two-col · --wide · --reverse · .atl-img-inset</span></div>
+    <p class="cat-entry__desc">Image + text side by side, stacked on mobile. <code>--wide</code> gives the larger content-page gap, <code>--reverse</code> puts the image on the right, <code>atl-img-inset</code> adds breathing room around the image. A button inside a stack hugs its label automatically.</p>
+  </section>
+  <template id="tpl-two-col">
+<!-- SECTION: Content (two columns) -->
+<div class="atl-section atl-section--content">
+  <div class="atl-container">
+    <div class="atl-row atl-row--spaced">
+
+      <div class="atl-col-12">
+        <div class="atl-two-col atl-two-col--wide">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/9a501325-c758-40ef-b477-9.jpg" alt="" class="atl-img-inset">
+          <div class="atl-stack-4">
+            <h2 class="atl-heading-3">Što je uvođenje u posao i zašto je važno?</h2>
+            <p class="atl-body">Uvođenje u posao je proces u kojem novi zaposlenici stječu uvid u kompaniju, njenu kulturu i procese rada.</p>
+            <a class="atl-btn atl-btn--primary" href="#">Pročitaj više</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="atl-col-12">
+        <div class="atl-two-col atl-two-col--wide atl-two-col--reverse">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/961d2316-ad72-4584-8f67-2.jpg" alt="" class="atl-img-inset">
+          <div class="atl-stack-4">
+            <h2 class="atl-heading-3">Tko je Buddy?</h2>
+            <p class="atl-body">Buddy je kolega koji pomaže tek zaposlenom Atlantikovcu da se osjeća sigurno i dobrodošlo.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+  </template>
+
+  <!-- ========================================================== -->
+  <section class="cat-entry" id="value-video" data-snippet="tpl-value-video">
+    <div class="cat-entry__head"><h2 class="cat-entry__title">Text + video</h2><span class="cat-entry__classes">.atl-video · --natural</span></div>
+    <p class="cat-entry__desc">YouTube thumbnail with a play button, linking out. Default crop is 4:3; add <code>atl-video--natural</code> to keep the thumbnail's own ratio. Thumbnail URL: <code>https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg</code>.</p>
+  </section>
+  <template id="tpl-value-video">
+<!-- SECTION: Value -->
+<div class="atl-section atl-section--value">
+  <div class="atl-container">
+    <div class="atl-two-col atl-two-col--wide">
+      <div class="atl-two-col__media">
+        <a href="https://www.youtube.com/watch?v=uued_bSXRy4" target="_blank" rel="noopener" class="atl-video">
+          <img src="https://img.youtube.com/vi/uued_bSXRy4/maxresdefault.jpg" alt="Rast - Atlantic Grupa">
+          <div class="atl-video__play">
+            <svg width="80" height="56" viewBox="0 0 80 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="80" height="56" rx="12" fill="#FF0000"/>
+              <polygon points="32,16 32,40 56,28" fill="white"/>
+            </svg>
+          </div>
+        </a>
+      </div>
+      <div class="atl-two-col__body atl-stack-4">
+        <h2 class="atl-heading-3">RAST: STVARAMO NOVU VRIJEDNOST</h2>
+        <p class="atl-body">Zato što uvijek težimo napretku, nikad ne gubimo apetit za stalnim i stabilnim rastom.</p>
+      </div>
+    </div>
+  </div>
+</div>
+  </template>
+
+  <!-- ========================================================== -->
+  <section class="cat-entry" id="testimonials" data-snippet="tpl-testimonials">
+    <div class="cat-entry__head"><h2 class="cat-entry__title">Testimonials</h2><span class="cat-entry__classes">.atl-testimonials · .atl-testimonial__img--crop</span></div>
+    <p class="cat-entry__desc">Three quotes in a row, one per column on mobile. <code>atl-testimonial__img--crop</code> crops portraits to a fixed 260px height; leave it off to show the full photo.</p>
+  </section>
+  <template id="tpl-testimonials">
+<!-- SECTION: Testimonials -->
+<div class="atl-section atl-section--testimonials">
+  <div class="atl-container">
+    <div class="atl-stack-8">
+      <h2 class="atl-heading-2">Što kažu naši Atlantikovci</h2>
+      <div class="atl-row atl-testimonials">
+
+        <div class="atl-col-4 atl-stack-4">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/349d6e6f-4162-4b90-98c4-9.jpg" alt="Olja Nestov" class="atl-testimonial__img atl-testimonial__img--crop">
+          <div class="atl-stack-2">
+            <div>
+              <p class="atl-subheading">Olja Nestov</p>
+              <p class="atl-caption"><strong>senior specijalist digitalnog marketinga</strong></p>
+            </div>
+            <p class="atl-caption">"Moj prvi dan pamtim vrlo dobro."</p>
+          </div>
+        </div>
+
+        <div class="atl-col-4 atl-stack-4">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/97d56eb3-8018-4dc2-8ef3-7.jpg" alt="Siniša Kovačević" class="atl-testimonial__img atl-testimonial__img--crop">
+          <div class="atl-stack-2">
+            <div>
+              <p class="atl-subheading">Siniša Kovačević</p>
+              <p class="atl-caption"><strong>rukovoditelj ključnih kupaca</strong></p>
+            </div>
+            <p class="atl-caption">"Upoznao sam sve ključne ljude koji danas vode kompaniju."</p>
+          </div>
+        </div>
+
+        <div class="atl-col-4 atl-stack-4">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/8290f7a7-8ca9-4021-b111-a.jpg" alt="Maja Šiprak" class="atl-testimonial__img atl-testimonial__img--crop">
+          <div class="atl-stack-2">
+            <div>
+              <p class="atl-subheading">Maja Šiprak</p>
+              <p class="atl-caption"><strong>senior voditelj razvoja robne marke</strong></p>
+            </div>
+            <p class="atl-caption">"Upoznala sam brojne ljude već prvi dan."</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+  </template>
+
+  <!-- ========================================================== -->
+  <section class="cat-entry" id="accordion" data-snippet="tpl-accordion">
+    <div class="cat-entry__head"><h2 class="cat-entry__title">Accordion (FAQ)</h2><span class="cat-entry__classes">.atl-accordion</span></div>
+    <p class="cat-entry__desc">One item open at a time. Needs the <a href="#script-accordion">accordion script</a> at the bottom of the page.</p>
+  </section>
+  <template id="tpl-accordion">
+<!-- SECTION: FAQ -->
+<div class="atl-section">
+  <div class="atl-container">
+    <div class="atl-stack-6">
+      <h2 class="atl-heading-2">Česta pitanja</h2>
+      <div class="atl-accordion">
+
+        <div class="atl-accordion__item">
+          <button class="atl-accordion__trigger">Gdje mogu saznati više o objavljenim natječajima?</button>
+          <div class="atl-accordion__panel">
+            <p class="atl-caption">Otvorena radna mjesta oglašavamo na karijernoj stranici gdje uz pojedini oglas stoji i link za prijavu.</p>
+            <a class="atl-btn atl-btn--primary" href="#">Meni poslova</a>
+          </div>
+        </div>
+
+        <div class="atl-accordion__item">
+          <button class="atl-accordion__trigger">Mogu li se prijaviti na više od jednog natječaja?</button>
+          <div class="atl-accordion__panel">
+            <p class="atl-caption">Da, možeš se prijaviti na sve natječaje koji te zanimaju.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+  </template>
+
+  <!-- ========================================================== -->
+  <section class="cat-entry" id="role-cards" data-snippet="tpl-role-cards">
+    <div class="cat-entry__head"><h2 class="cat-entry__title">Role cards</h2><span class="cat-entry__classes">.atl-role-card</span></div>
+    <p class="cat-entry__desc">Clickable image + title + button linking to a role page. The whole card is the link.</p>
+  </section>
+  <template id="tpl-role-cards">
+<!-- SECTION: Roles -->
+<div class="atl-section">
+  <div class="atl-container">
+    <div class="atl-row">
+      <div class="atl-col-6">
+        <a class="atl-role-card" href="#">
+          <div class="atl-role-card__image">
+            <img src="https://rmkcdn.successfactors.com/fbe9912e/61313fa5-26e9-4a1c-a094-e.jpg" alt="Farmaceut">
+          </div>
+          <h2 class="atl-subheading">Farmaceut</h2>
+          <span class="atl-btn atl-btn--primary">Zaposli se</span>
+        </a>
+      </div>
+      <div class="atl-col-6">
+        <a class="atl-role-card" href="#">
+          <div class="atl-role-card__image">
+            <img src="https://rmkcdn.successfactors.com/fbe9912e/21954a8c-9d53-4d05-ba3c-8.jpg" alt="Farmaceutski tehničar">
+          </div>
+          <h2 class="atl-subheading">Farmaceutski tehničar</h2>
+          <span class="atl-btn atl-btn--primary">Zaposli se</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+  </template>
+
+  <!-- ========================================================== -->
+  <section class="cat-entry" id="next" data-snippet="tpl-next">
+    <div class="cat-entry__head"><h2 class="cat-entry__title">Next page teaser</h2><span class="cat-entry__classes">.atl-section--next</span></div>
+    <p class="cat-entry__desc">Sits right above the jobs block and links to the next page in a series. The "Okusi" pages form a loop: povezanosti → uključenosti → dobrostanja → izvrsnosti → priznanja → povezanosti.</p>
+  </section>
+  <template id="tpl-next">
+<!-- SECTION: Next Taste -->
+<div class="atl-section atl-section--next">
+  <div class="atl-container">
+    <div class="atl-two-col atl-two-col--wide">
+      <div class="atl-stack-4">
+        <h2 class="atl-heading-2">Privlačenje i uključivost</h2>
+        <a href="https://careers.atlanticgrupa.com/content/Okusi-ukljucenosti/?locale=hr_HR" class="atl-btn atl-btn--primary">Nastavi čitati</a>
+      </div>
+      <img src="https://rmkcdn.successfactors.com/fbe9912e/cf58d08c-5e5d-4cc0-974e-5.jpg" alt="Privlačenje i uključivost">
+    </div>
+  </div>
+</div>
+  </template>
+
+  <!-- ========================================================== -->
+  <section class="cat-entry" id="jobs" data-snippet="tpl-jobs">
+    <div class="cat-entry__head"><h2 class="cat-entry__title">Jobs block</h2><span class="cat-entry__classes">.atl-section--jobs · .atl-apply</span></div>
+    <p class="cat-entry__desc">Standard closing block before the footer. The first link points to all open positions; on function pages (e.g. Prodaja) it can point to that function's job list instead.</p>
+  </section>
+  <template id="tpl-jobs">
+<!-- SECTION: Jobs -->
+<div class="atl-section atl-section--jobs">
+  <div class="atl-container">
+    <h2 class="atl-heading-2">Prilika je na stolu, odaberi svoju!</h2>
+  </div>
+</div>
+<div class="atl-apply-wrapper">
+  <a class="atl-apply" href="https://careers.atlanticgrupa.com/go/Sve-poslovne-mogucnosti/9208201/">
+    <div class="atl-container">
+      <div class="atl-apply__inner">
+        <span class="atl-apply__text">Meni poslova - Pogledaj trenutno otvorene pozicije!</span>
+        <div class="atl-apply__arrow">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/b0393cdf-434c-414e-bff2-d.png" alt="">
+        </div>
+      </div>
+    </div>
+  </a>
+  <div class="atl-container"><hr class="atl-rule"></div>
+  <a class="atl-apply" href="https://careers.atlanticgrupa.com/content/Talent-Community/">
+    <div class="atl-container">
+      <div class="atl-apply__inner">
+        <span class="atl-apply__text">Postani dio našeg tima - upiši se u bazu potencijalnih kandidata!</span>
+        <div class="atl-apply__arrow">
+          <img src="https://rmkcdn.successfactors.com/fbe9912e/b0393cdf-434c-414e-bff2-d.png" alt="">
+        </div>
+      </div>
+    </div>
+  </a>
+</div>
+  </template>
+
+  <!-- ========================================================== -->
+  <section class="cat-entry" id="apply-banner" data-snippet="tpl-apply-banner">
+    <div class="cat-entry__head"><h2 class="cat-entry__title">Apply banner</h2><span class="cat-entry__classes">.atl-apply-banner</span></div>
+    <p class="cat-entry__desc">Red full-width call to action, used on role pages. For long email addresses put <code>&lt;wbr&gt;</code> after the <code>@</code> so it breaks cleanly on phones.</p>
+  </section>
+  <template id="tpl-apply-banner">
+<!-- SECTION: Apply CTA (email) -->
+<div class="atl-section atl-section--flush">
+  <a class="atl-apply-banner" href="mailto:zaposljavanje@atlanticgrupa.com">
+    <div class="atl-container">
+      <div class="atl-apply-banner__inner">
+        <span>Prijavi se na <strong>zaposljavanje@<wbr>atlanticgrupa.com</strong></span>
+        <img class="atl-apply-banner__arrow" src="https://rmkcdn.successfactors.com/fbe9912e/5cb6593c-c364-4ca2-a098-0.png" alt="">
+      </div>
+    </div>
+  </a>
+</div>
+  </template>
+
+  <!-- ========================================================== -->
+  <section class="cat-entry" id="footer" data-snippet="tpl-footer">
+    <div class="cat-entry__head"><h2 class="cat-entry__title">Footer</h2><span class="cat-entry__classes">.atl-footer</span></div>
+    <p class="cat-entry__desc">Identical on every page.</p>
+  </section>
+  <template id="tpl-footer">
+<!-- SECTION: Footer -->
+<footer class="atl-footer">
+  <div class="atl-container">
+    <div class="atl-footer__inner">
+      <img src="https://rmkcdn.successfactors.com/fbe9912e/9b39ff86-5998-4b65-8cce-0.png" alt="Atlantic Grupa" class="atl-footer__logo">
+      <div class="atl-footer__social">
+        <a href="https://www.linkedin.com/company/atlantic-grupa/"><img src="https://rmkcdn.successfactors.com/fbe9912e/ae077d4e-e9da-4812-b60a-3.png" alt="LinkedIn"></a>
+        <a href="https://www.youtube.com/user/atlanticgrupanews"><img src="https://rmkcdn.successfactors.com/fbe9912e/52420cee-4f9f-4754-bda5-1.png" alt="YouTube"></a>
+        <a href="mailto:zaposljavanje@atlanticgrupa.com"><img src="https://rmkcdn.successfactors.com/fbe9912e/00165d7e-6db2-4322-b7e7-f.png" alt="Email"></a>
+      </div>
+    </div>
+  </div>
+</footer>
+  </template>
+
+  <!-- ========================================================== -->
+  <section class="cat-entry" id="script-parallax" data-snippet="tpl-script-parallax" data-code-only>
+    <div class="cat-entry__head"><h2 class="cat-entry__title">Parallax script</h2><span class="cat-entry__classes">bottom of &lt;body&gt;</span></div>
+    <p class="cat-entry__desc">Once per page that has a <code>.atl-parallax</code>. Handles every parallax on the page and the <code>data-mobile-x</code> setting.</p>
+  </section>
+  <template id="tpl-script-parallax">
+<!-- SCRIPT: Parallax -->
+<script>
+(function() {
+  var els = document.querySelectorAll('.atl-parallax');
+  function update() {
+    var isMobile = window.innerWidth <= 767;
+    var viewH = window.innerHeight;
+    els.forEach(function(el) {
+      var rect = el.getBoundingClientRect();
+      var ratio = ((rect.top + rect.height / 2) / viewH - 0.5) * 0.8;
+      el.style.backgroundPositionX = (isMobile && el.dataset.mobileX) ? el.dataset.mobileX : '';
+      el.style.backgroundPositionY = (50 + ratio * 100) + '%';
+    });
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+  </template>
+
+  <!-- ========================================================== -->
+  <section class="cat-entry" id="script-accordion" data-snippet="tpl-script-accordion" data-code-only>
+    <div class="cat-entry__head"><h2 class="cat-entry__title">Accordion script</h2><span class="cat-entry__classes">bottom of &lt;body&gt;</span></div>
+    <p class="cat-entry__desc">Once per page that has a <code>.atl-accordion</code>.</p>
+  </section>
+  <template id="tpl-script-accordion">
+<!-- SCRIPT: Accordion -->
+<script>
+  document.querySelectorAll('.atl-accordion__trigger').forEach(function(trigger) {
+    trigger.addEventListener('click', function() {
+      var panel = this.nextElementSibling;
+      var isOpen = this.classList.contains('is-open');
+      var accordion = this.closest('.atl-accordion');
+      accordion.querySelectorAll('.atl-accordion__trigger').forEach(function(t) {
+        t.classList.remove('is-open');
+        t.nextElementSibling.classList.remove('is-open');
+      });
+      if (!isOpen) {
+        this.classList.add('is-open');
+        panel.classList.add('is-open');
+      }
+    });
+  });
+</script>
+  </template>
+
+</main>
+</div>
+
+<script>
+// Catalog renderer: each entry shows a live preview and the copyable code from the same <template>.
+(function() {
+  function dedent(text) {
+    var lines = text.replace(/^\n+|\s+$/g, '').split('\n');
+    var indent = Math.min.apply(null, lines.filter(function(l) { return l.trim(); })
+      .map(function(l) { return l.match(/^ */)[0].length; }));
+    return lines.map(function(l) { return l.slice(indent); }).join('\n');
+  }
+
+  document.querySelectorAll('[data-snippet]').forEach(function(entry) {
+    var tpl = document.getElementById(entry.dataset.snippet);
+    var code = dedent(tpl.innerHTML);
+    var codeOnly = entry.hasAttribute('data-code-only');
+
+    if (!codeOnly) {
+      var preview = document.createElement('div');
+      preview.className = 'cat-preview';
+      preview.appendChild(tpl.content.cloneNode(true));
+      entry.appendChild(preview);
+    }
+
+    var box = document.createElement('div');
+    box.className = 'cat-code' + (codeOnly ? ' cat-code--only' : '');
+    var btn = document.createElement('button');
+    btn.className = 'cat-copy';
+    btn.type = 'button';
+    btn.textContent = 'Copy';
+    btn.addEventListener('click', function() {
+      navigator.clipboard.writeText(code).then(function() {
+        btn.textContent = 'Copied';
+        setTimeout(function() { btn.textContent = 'Copy'; }, 1500);
+      });
+    });
+    var pre = document.createElement('pre');
+    pre.textContent = code;
+    box.appendChild(btn);
+    box.appendChild(pre);
+    entry.appendChild(box);
+  });
+
+  // Run the page scripts once so previews behave like real pages.
+  ['tpl-script-parallax', 'tpl-script-accordion'].forEach(function(id) {
+    var src = document.getElementById(id).content.querySelector('script').textContent;
+    var s = document.createElement('script');
+    s.textContent = src;
+    document.body.appendChild(s);
+  });
+})();
+</script>
+</body>
+</html>
