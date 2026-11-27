@@ -295,6 +295,23 @@ a {
   }
 }
 
+/* ---- atl-hero--image (full-bleed photo, no text) ---- */
+
+.atl-hero--image {
+  padding: 0;
+  overflow: hidden;
+  height: clamp(320px, 55vh, 80vh);
+}
+
+.atl-hero__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 /* ---- atl-hero--split (light bg, text left, cutout image right) ---- */
 
 .atl-hero--split {
