@@ -2253,7 +2253,8 @@ body.job-page .jobDisplay > .content > .social-apply-button-container {
   align-items: center;
   row-gap: var(--atl-sp-2);
   float: none;
-  margin: 0 0 var(--atl-sp-8);
+  max-width: none; /* SAP caps .inner at 960px */
+  margin: 0 auto var(--atl-sp-8);
   padding: 0;
   list-style: none;
 }
