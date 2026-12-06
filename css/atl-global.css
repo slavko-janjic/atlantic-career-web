@@ -46,16 +46,37 @@
   box-sizing: border-box;
 }
 
-/* Override SAP/Bootstrap h1-h4 color injection */
+/* SAP loads Bootstrap 3 (html 10px, h1-h6 weight 500 / line-height 1.1)
+   and a legacy theme with `h1, h2, h3, h4 { color: red !important }`.
+   Every colour rule that targets a heading is therefore !important,
+   and heading weight/line-height are set explicitly. Never use rem:
+   it resolves against Bootstrap's 10px root. */
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--atl-font-black);
-  color: var(--atl-red);
+  font-weight: 700;
+  line-height: normal;
+  color: var(--atl-red) !important;
   margin: 0;
 }
 
 img {
   max-width: 100%;
   display: block;
+  vertical-align: baseline;
+}
+
+/* Top-level blocks reset the inherited text metrics (SAP body is 14px /
+   line-height 1.42857) so unclassed text renders like the preview. */
+.atl-theme-pharma,
+.atl-section,
+.atl-hero,
+.atl-parallax,
+.atl-apply-wrapper,
+.atl-apply-banner,
+.atl-carousel,
+.atl-footer {
+  font-size: 16px;
+  line-height: normal;
 }
 
 a {
@@ -66,32 +87,32 @@ a {
 
 .atl-heading-1 {
   font-family: var(--atl-font-black);
-  font-size: clamp(2.4rem, 4vw, 5.4rem);
-  color: var(--atl-red);
+  font-size: clamp(38.4px, 4vw, 86.4px);
+  color: var(--atl-red) !important;
   line-height: 1.05;
   margin: 0;
 }
 
 .atl-heading-2 {
   font-family: var(--atl-font-black);
-  font-size: clamp(2rem, 3vw, 3.6rem);
-  color: var(--atl-red);
+  font-size: clamp(32px, 3vw, 57.6px);
+  color: var(--atl-red) !important;
   line-height: 1.1;
   margin: 0;
 }
 
 .atl-heading-3 {
   font-family: var(--atl-font-black);
-  font-size: clamp(1.6rem, 2.2vw, 2.4rem);
-  color: var(--atl-red);
+  font-size: clamp(25.6px, 2.2vw, 38.4px);
+  color: var(--atl-red) !important;
   line-height: 1.15;
   margin: 0;
 }
 
 .atl-heading-4 {
   font-family: var(--atl-font-black);
-  font-size: clamp(1.6rem, 2vw, 2.4rem);
-  color: var(--atl-dark);
+  font-size: clamp(25.6px, 2vw, 38.4px);
+  color: var(--atl-dark) !important;
   line-height: 1.2;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -100,15 +121,15 @@ a {
 
 .atl-subheading {
   font-family: var(--atl-font-medium);
-  font-size: clamp(1.2rem, 1.5vw, 1.8rem);
-  color: var(--atl-dark);
+  font-size: clamp(19.2px, 1.5vw, 28.8px);
+  color: var(--atl-dark) !important;
   line-height: 1.3;
   margin: 0;
 }
 
 .atl-lead {
   font-family: var(--atl-font-book);
-  font-size: clamp(1.2rem, 1.6vw, 2rem);
+  font-size: clamp(19.2px, 1.6vw, 32px);
   color: var(--atl-dark);
   line-height: 1.5;
   margin: 0;
@@ -116,7 +137,7 @@ a {
 
 .atl-body {
   font-family: var(--atl-font-book);
-  font-size: clamp(1rem, 1.2vw, 1.2rem);
+  font-size: clamp(16px, 1.2vw, 19.2px);
   color: var(--atl-dark);
   line-height: 1.4;
   margin: 0;
@@ -124,7 +145,7 @@ a {
 
 .atl-caption {
   font-family: var(--atl-font-book);
-  font-size: clamp(0.9rem, 1.2vw, 1rem);
+  font-size: clamp(14.4px, 1.2vw, 16px);
   color: #666;
   line-height: 1.5;
   margin: 0;
@@ -132,7 +153,7 @@ a {
 
 .atl-label {
   font-family: var(--atl-font-medium);
-  font-size: 1.1rem;
+  font-size: 17.6px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--atl-dark);
@@ -218,7 +239,7 @@ a {
 .atl-section--red h4,
 .atl-section--red h5,
 .atl-section--red h6 {
-  color: var(--atl-white);
+  color: var(--atl-white) !important;
 }
 
 .atl-section--red .atl-body,
@@ -302,7 +323,7 @@ a {
 .atl-hero--photo h2,
 .atl-hero--photo .atl-body,
 .atl-hero--photo .atl-lead {
-  color: var(--atl-white);
+  color: var(--atl-white) !important;
 }
 
 /* ---- atl-hero--red (solid red statement banner) ---- */
@@ -315,7 +336,7 @@ a {
 .atl-hero--red h2,
 .atl-hero--red .atl-body,
 .atl-hero--red .atl-lead {
-  color: var(--atl-white);
+  color: var(--atl-white) !important;
 }
 
 /* ---- atl-hero--image (full-bleed photo, no text) ---- */
@@ -415,7 +436,7 @@ a {
 .atl-hero--dark h2,
 .atl-hero--dark .atl-body,
 .atl-hero--dark .atl-lead {
-  color: var(--atl-white);
+  color: var(--atl-white) !important;
 }
 
 /* ---- atl-hero--bleed (white, no padding, image pinned to bottom-left) ---- */
@@ -620,7 +641,7 @@ a {
 /* ---- atl-testimonial ---- */
 
 .atl-row.atl-testimonials {
-  gap: 4rem;
+  gap: 64px;
 }
 
 .atl-testimonial__img {
@@ -648,7 +669,7 @@ a {
   text-align: left;
   padding: 32px 0;
   font-family: var(--atl-font-black);
-  font-size: clamp(1.2rem, 1.4vw, 1.6rem);
+  font-size: clamp(19.2px, 1.4vw, 25.6px);
   color: var(--atl-dark);
   cursor: pointer;
   display: flex;
@@ -658,7 +679,7 @@ a {
 
 .atl-accordion__trigger::after {
   content: '+';
-  font-size: 2rem;
+  font-size: 32px;
   line-height: 1;
   flex-shrink: 0;
 }
@@ -668,14 +689,14 @@ a {
 }
 
 .atl-accordion__trigger.is-open::after {
-  content: '−';
+  content: '\2212';
 }
 
 .atl-accordion__panel {
   display: none;
   padding: 0 0 24px;
   font-family: var(--atl-font-book);
-  font-size: clamp(1rem, 1.2vw, 1.2rem);
+  font-size: clamp(16px, 1.2vw, 19.2px);
   line-height: 1.4;
   color: var(--atl-dark);
   border-bottom: 1px solid rgba(51, 51, 51, 0.2);
@@ -723,7 +744,8 @@ a {
 .atl-carousel__next {
   background: transparent;
   border: none;
-  font-size: 2rem;
+  font-family: Arial, sans-serif;
+  font-size: 32px;
   cursor: pointer;
   color: var(--atl-dark);
   padding: 4px 8px;
@@ -757,7 +779,7 @@ a {
   color: var(--atl-white);
   text-decoration: none !important;
   font-family: var(--atl-font-book);
-  font-size: clamp(1.4rem, 2vw, 2.2rem);
+  font-size: clamp(22.4px, 2vw, 35.2px);
   line-height: 1.3;
   transition: opacity 0.2s ease;
   overflow: hidden;
@@ -797,7 +819,7 @@ a {
 /* Two-line banner: big title + smaller note with an email */
 .atl-apply-banner__title {
   font-family: var(--atl-font-black);
-  font-size: clamp(2rem, 3vw, 3.6rem);
+  font-size: clamp(32px, 3vw, 57.6px);
   color: var(--atl-white);
   line-height: 1.1;
   margin: 0 0 var(--atl-sp-1);
@@ -805,7 +827,7 @@ a {
 
 .atl-apply-banner__note {
   font-family: var(--atl-font-black);
-  font-size: clamp(1.2rem, 1.4vw, 1.8rem);
+  font-size: clamp(19.2px, 1.4vw, 28.8px);
   color: var(--atl-dark);
 }
 
@@ -848,7 +870,7 @@ a {
 
 .atl-apply__text {
   font-family: var(--atl-font-black);
-  font-size: clamp(1.4rem, 1.8vw, 2.4rem);
+  font-size: clamp(22.4px, 1.8vw, 38.4px);
   color: var(--atl-red);
 }
 
@@ -932,7 +954,7 @@ a {
   justify-content: center;
   gap: var(--atl-sp-2) var(--atl-sp-4);
   font-family: var(--atl-font-book);
-  font-size: 1.4rem;
+  font-size: 22.4px;
   list-style: none;
   padding: 0;
   margin: 0;
@@ -949,7 +971,7 @@ a {
 
 .atl-footer__copy {
   font-family: var(--atl-font-book);
-  font-size: 1.2rem;
+  font-size: 19.2px;
   color: #999;
   margin: 0;
 }
@@ -986,8 +1008,8 @@ a {
 }
 
 .atl-parallax__heading {
-  color: var(--atl-white);
-  font-size: clamp(2.6rem, 4.8vw, 6rem);
+  color: var(--atl-white) !important;
+  font-size: clamp(41.6px, 4.8vw, 96px);
 }
 
 @media (min-width: 768px) {
@@ -1098,7 +1120,7 @@ a {
 
 .atl-theme-pharma .atl-hero--pharma h1,
 .atl-theme-pharma .atl-hero--pharma .atl-label {
-  color: var(--atl-white);
+  color: var(--atl-white) !important;
 }
 
 /* ---- responsibilities list ---- */
@@ -1112,7 +1134,7 @@ a {
 }
 
 .atl-theme-pharma .atl-responsibilities li {
-  padding: 1.6rem 0;
+  padding: 25.6px 0;
   border-top: 1px solid var(--atl-pharma-green);
 }
 
@@ -1141,7 +1163,7 @@ a {
 }
 
 .atl-theme-pharma .atl-hero--pharma-light h1 {
-  color: var(--atl-dark);
+  color: var(--atl-dark) !important;
 }
 
 /* ---- atl-intro (Farmacia hero) ---- */
@@ -1243,7 +1265,7 @@ a {
 
 .atl-theme-pharma .atl-category__title {
   font-family: var(--atl-font-black);
-  font-size: clamp(1.8rem, 2.5vw, 3rem);
+  font-size: clamp(28.8px, 2.5vw, 48px);
   color: var(--atl-pharma-green);
 }
 
@@ -1272,7 +1294,7 @@ a {
 
 .atl-theme-pharma .atl-benefits__column-title {
   font-family: var(--atl-font-black);
-  font-size: clamp(1.6rem, 2vw, 2.2rem);
+  font-size: clamp(25.6px, 2vw, 35.2px);
   color: var(--atl-pharma-green);
   margin: 0 0 var(--atl-sp-4);
   line-height: 1.2;
@@ -1304,7 +1326,7 @@ a {
 
 .atl-theme-pharma .atl-perk-item span {
   font-family: var(--atl-font-book);
-  font-size: clamp(1rem, 1.2vw, 1.4rem);
+  font-size: clamp(16px, 1.2vw, 22.4px);
   color: var(--atl-dark);
   line-height: 1.6;
 }
@@ -1359,7 +1381,7 @@ a {
 
 .atl-theme-pharma .atl-apply__text {
   font-family: var(--atl-font-black);
-  font-size: clamp(1.4rem, 1.8vw, 2.4rem);
+  font-size: clamp(22.4px, 1.8vw, 38.4px);
   color: var(--atl-dark);
   display: flex;
   flex-wrap: wrap;
@@ -1393,7 +1415,7 @@ a {
   }
 
   .atl-theme-pharma .atl-apply__text {
-    font-size: 1.4rem;
+    font-size: 22.4px;
   }
 }
 
@@ -1498,7 +1520,7 @@ a {
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  font-size: 1.4rem;
+  font-size: 22.4px;
   line-height: 1;
   display: flex;
   align-items: center;

@@ -302,3 +302,14 @@ No separate file or system needed — SAP already provides the hook via the `lan
 | `.alt` | Replaced by `.atl-section--alt` |
 | All inline `font-family: custom...` style attributes | Typography classes handle it |
 | Duplicate style blocks on every page | One global file |
+
+## SAP environment constraints (2026-12-06)
+
+The live site loads Bootstrap 3 and a legacy theme before our Global CSS:
+
+- `html { font-size: 10px }`: **never use `rem`** in our CSS; use px.
+- `h1, h2, h3, h4 { color: red !important }`: every colour rule that targets a heading must be `!important`.
+- Bootstrap heading weight 500 / line-height 1.1 and body 14px / 1.42857; our reset pins heading weight/line-height and the top-level blocks reset font-size and line-height.
+- The Custom Code wrapper has the class `display`, which the theme sizes at `8rem !important`.
+
+`tools/sap-sim.css` recreates this environment. Load it before `css/atl-global.css` in a preview to check for conflicts.

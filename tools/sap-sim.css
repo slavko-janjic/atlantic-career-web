@@ -1,0 +1,40 @@
+/* ============================================================
+   SAP SIMULATION — test harness only, never paste into SAP.
+   Recreates the CSS environment of careers.atlanticgrupa.com
+   (captured 2026-12-06) so local previews can be checked for
+   conflicts: Bootstrap 3 + the site's legacy theme rules.
+   Load it BEFORE css/atl-global.css.
+   ============================================================ */
+@import url("https://careers.atlanticgrupa.com/platform/bootstrap/3.4.8_NES/css/bootstrap.min.css");
+
+body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #333; line-height: 1.42857; }
+a { color: rgb(237, 28, 43); }
+
+/* legacy theme (sheet 9) */
+a.fill { display: flex; height: 100%; width: 100%; text-decoration: none !important; }
+.rule { margin: 0px; padding: 0px; border: 1px solid rgb(210, 213, 215) !important; }
+.btn { border-radius: 4rem; padding: 1rem 2rem; box-shadow: none; border: none; }
+.alt { background-color: rgb(245, 245, 245); }
+h1, h2, h3, h4 { font-family: custom7a590e3d1f3945ba91932; color: rgb(237, 28, 43) !important; }
+h4 { font-size: 32px; text-align: left; text-transform: uppercase; }
+.description { font-size: 32px; text-align: left; color: rgb(51, 51, 51); font-family: custom1cdc72a1280c488ba8954; }
+.lead { font-family: custom1cdc72a1280c488ba8954; }
+@media only screen and (min-width: 320px) {
+  .h3 { font-size: 48px !important; font-family: custom7a590e3d1f3945ba91932; }
+  .heading { font-family: custom7a590e3d1f3945ba91932; font-size: 3rem; padding: 2rem 0px; }
+  .wide { color: white; font-size: 5rem; padding: 15%; font-family: custom7a590e3d1f3945ba91932; }
+}
+/* legacy theme (sheet 10/11) */
+.atlwhite { color: rgb(255, 255, 255) !important; }
+.atlred { color: rgb(244, 37, 61) !important; }
+.atldgray { color: rgb(51, 51, 51) !important; }
+.atlblack { color: rgb(0, 0, 0) !important; }
+.atlbg { background-color: rgb(245, 245, 245) !important; }
+.pad1 { padding: 4rem; }
+.pad2 { padding: 8rem; }
+.cta { column-gap: 0px; color: white; align-items: stretch; }
+.left { text-align: left; }
+.right { text-align: right; }
+.active { background-color: transparent; border-bottom: 1px solid transparent; }
+.accordion { font-family: custom7a590e3d1f3945ba91932; font-size: 24px; color: rgb(51, 51, 51); }
+.accpanel { display: none; }
