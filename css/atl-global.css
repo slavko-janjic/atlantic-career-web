@@ -1682,3 +1682,262 @@ a {
    Example:
    html[lang="sl-SI"] .atl-hero__content { max-width: 65%; }
 */
+
+/* ============================================================
+   SAP JOB SEARCH PAGE (/search/)
+   System page rendered by SAP: styled only from Global CSS,
+   scoped to body.search-page.
+   ============================================================ */
+
+body.search-page #content > .inner {
+  padding-left: var(--atl-gap);
+  padding-right: var(--atl-gap);
+}
+
+body.search-page .breadcrumbtrail {
+  padding-top: var(--atl-sp-4);
+}
+
+body.search-page .breadcrumb {
+  background: none;
+  padding: 0 !important;
+  margin: 0;
+  font-family: var(--atl-font-book);
+  font-size: 14px;
+  color: #888;
+}
+
+body.search-page .breadcrumb a:not(#atl-link) {
+  color: var(--atl-dark) !important;
+}
+
+body.search-page .keyword-title {
+  font-family: var(--atl-font-black);
+  font-weight: 700;
+  font-size: clamp(32px, 3vw, 57.6px);
+  line-height: 1.1;
+  color: var(--atl-red) !important;
+  max-width: none;
+  margin: var(--atl-sp-4) 0 var(--atl-sp-6);
+}
+
+/* ---- search band ---- */
+body.search-page div.searchwell {
+  background-color: var(--atl-bg) !important;
+  color: var(--atl-dark) !important;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: var(--atl-sp-4);
+  margin: 0 0 var(--atl-sp-6);
+}
+
+/* one flexible row: [keyword] [location] [button] */
+body.search-page div.searchwell .container-fluid {
+  padding: 0;
+}
+
+body.search-page div.searchwell .columnizedSearchForm,
+body.search-page div.searchwell .fieldContainer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--atl-sp-2);
+  margin: 0;
+}
+
+body.search-page div.searchwell .columnizedSearchForm::before,
+body.search-page div.searchwell .columnizedSearchForm::after,
+body.search-page div.searchwell .fieldContainer::before,
+body.search-page div.searchwell .fieldContainer::after {
+  display: none;
+}
+
+body.search-page div.searchwell .columnizedSearchForm > .column {
+  flex: 1 1 400px;
+  width: auto;
+  padding: 0;
+}
+
+body.search-page div.searchwell .fieldContainer > div {
+  flex: 1 1 220px;
+  width: auto;
+  padding: 0;
+  margin: 0;
+}
+
+body.search-page div.searchwell .rd-searchbutton {
+  flex: 0 0 auto;
+  width: auto;
+  padding: 0;
+}
+
+body.search-page div.searchwell .rd-searchbutton .row,
+body.search-page div.searchwell .search-submit {
+  margin: 0;
+  padding: 0;
+}
+
+body.search-page div.searchwell input.columnized-search {
+  display: block;
+  margin: 0;
+  height: 56px;
+  width: 100%;
+  padding: 0 24px;
+  border: 1px solid var(--atl-border);
+  border-radius: 40px;
+  background: var(--atl-white);
+  box-shadow: none;
+  font-family: var(--atl-font-book);
+  font-size: 16px;
+  color: var(--atl-dark);
+}
+
+body.search-page div.searchwell input.columnized-search:focus {
+  border: 1px solid var(--atl-dark) !important;
+  outline: none !important;
+}
+
+body.search-page div.searchwell .keywordsearch-button {
+  height: 56px;
+  width: 100%;
+  padding: 0 32px;
+  border: none;
+  border-radius: 40px;
+  background-color: var(--atl-red);
+  color: var(--atl-white);
+  font-family: var(--atl-font-medium);
+  font-size: 16px;
+  line-height: 1;
+  white-space: nowrap;
+  transition: opacity 0.2s ease;
+}
+
+body.search-page div.searchwell .keywordsearch-button:hover {
+  opacity: 0.85;
+}
+
+/* ---- results ---- */
+body.search-page .job-tile-result-container {
+  background: transparent !important;
+  padding: 0;
+}
+
+body.search-page #tile-search-results-label {
+  display: block;
+  font-family: var(--atl-font-book);
+  font-size: 14px;
+  color: #888;
+  margin: 0 0 var(--atl-sp-2);
+}
+
+body.search-page #job-tile-list {
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  margin: 0 0 var(--atl-sp-8);
+  border-top: 1px solid var(--atl-border);
+}
+
+body.search-page .job-tile {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid var(--atl-border);
+}
+
+body.search-page .job-tile .job-row {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  margin: 0;
+  padding: var(--atl-sp-4) 80px var(--atl-sp-4) 0;
+}
+
+body.search-page .job-tile .sub-section {
+  padding: 0;
+}
+
+/* red circle arrow, same asset as the job rows on our pages */
+body.search-page .job-tile-cell::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 48px;
+  height: 48px;
+  transform: translateY(-50%);
+  background: url('https://rmkcdn.successfactors.com/fbe9912e/b0393cdf-434c-414e-bff2-d.png') center / contain no-repeat;
+  transition: transform 0.2s ease;
+}
+
+body.search-page .job-tile:hover .job-tile-cell::after {
+  transform: translate(6px, -50%);
+}
+
+body.search-page .job-tile .section-title {
+  float: none;
+  display: block;
+  width: auto;
+  padding: 0;
+  margin: 0;
+  font-family: var(--atl-font-black) !important;
+  font-size: clamp(22.4px, 1.8vw, 32px) !important;
+  line-height: 1.2;
+}
+
+body.search-page .job-tile .jobTitle-link:not(#atl-link) {
+  color: var(--atl-red) !important;
+  text-decoration: none !important;
+}
+
+/* whole row clickable */
+body.search-page .job-tile .jobTitle-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+body.search-page .job-tile .oneline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--atl-sp-6);
+}
+
+body.search-page .job-tile .section-field {
+  float: none;
+  width: auto;
+  padding: 0;
+  margin-top: var(--atl-sp-2);
+  font-family: var(--atl-font-book) !important;
+  font-size: 16px !important;
+  color: var(--atl-dark) !important;
+}
+
+body.search-page .job-tile .section-label {
+  display: block;
+  margin-bottom: 4px;
+  font-family: var(--atl-font-medium) !important;
+  font-size: 12px !important;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #888 !important;
+}
+
+@media (max-width: 767px) {
+  body.search-page div.searchwell {
+    padding: var(--atl-sp-3) var(--atl-gap);
+  }
+  body.search-page div.searchwell .rd-searchbutton {
+    flex: 1 1 100%;
+  }
+  body.search-page .job-tile .job-row {
+    padding: var(--atl-sp-3) 64px var(--atl-sp-3) 0;
+  }
+  body.search-page .job-tile-cell::after {
+    width: 40px;
+    height: 40px;
+  }
+}
