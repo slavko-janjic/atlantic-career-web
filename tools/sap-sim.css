@@ -10,7 +10,8 @@
 body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #333; line-height: 1.42857; }
 a { color: rgb(237, 28, 43); }
 
-/* legacy theme (sheet 9) */
+/* legacy theme (sheet 9): removed from the live site on 2026-12-06, kept
+   here as a worst case so our CSS stays robust if it ever returns */
 a.fill { display: flex; height: 100%; width: 100%; text-decoration: none !important; }
 .rule { margin: 0px; padding: 0px; border: 1px solid rgb(210, 213, 215) !important; }
 .btn { border-radius: 4rem; padding: 1rem 2rem; box-shadow: none; border: none; }
@@ -38,3 +39,13 @@ h4 { font-size: 32px; text-align: left; text-transform: uppercase; }
 .active { background-color: transparent; border-bottom: 1px solid transparent; }
 .accordion { font-family: custom7a590e3d1f3945ba91932; font-size: 24px; color: rgb(51, 51, 51); }
 .accpanel { display: none; }
+
+/* Page shell + Custom Code component wrapper (wrap content in
+   <div class="outershell"><div class="customPlugin display linkcolor7b94cfc9 linkhovercolor7b94cfc9">
+   and give <body> the class "coreCSB"): site-wide and per-component link
+   colours, both forced with !important. */
+.outershell a, .outershell .link { color: rgb(237, 28, 43) !important; }
+.display { font-size: 8rem !important; }
+body.coreCSB .linkcolor7b94cfc9 a { color: rgb(237, 28, 43) !important; }
+body.coreCSB .linkhovercolor7b94cfc9 a:not(.btn):hover,
+body.coreCSB .linkhovercolor7b94cfc9 a:not(.btn):focus { color: rgb(237, 28, 43) !important; }

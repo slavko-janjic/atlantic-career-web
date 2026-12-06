@@ -312,4 +312,6 @@ The live site loads Bootstrap 3 and a legacy theme before our Global CSS:
 - Bootstrap heading weight 500 / line-height 1.1 and body 14px / 1.42857; our reset pins heading weight/line-height and the top-level blocks reset font-size and line-height.
 - The Custom Code wrapper has the class `display`, which the theme sizes at `8rem !important`.
 
-`tools/sap-sim.css` recreates this environment. Load it before `css/atl-global.css` in a preview to check for conflicts.
+- Links are force-coloured twice: site-wide (`.outershell a { color: … !important }`, the theme's link colour) and per component (`body.coreCSB .linkcolorXXXX a`). Links inside our blocks inherit via a scoped rule, and every rule that colours a link has a colour-only `:not(#atl-link)` twin, an ID-weight no-op that outranks both.
+
+`tools/sap-sim.css` recreates this environment, and `tools/sap-compare.js` diffs every page against a reference render (instructions in the file). Load it before `css/atl-global.css` in a preview to check for conflicts.
