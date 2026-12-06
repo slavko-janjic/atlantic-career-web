@@ -955,8 +955,10 @@ a {
 
 /* ---- atl-footer ---- */
 
+/* no bottom padding: SAP's own footer (#footer: links + copyright)
+   follows directly and continues this block */
 .atl-footer {
-  padding: var(--atl-sp-12) 0;
+  padding: var(--atl-sp-12) 0 0;
   background: var(--atl-white);
   border-top: 1px solid var(--atl-border);
 }
@@ -2209,5 +2211,122 @@ body.job-page .jobDisplay > .content > .social-apply-button-container {
     display: block;
     min-width: 0;
     margin-top: var(--atl-sp-2);
+  }
+}
+
+/* ============================================================
+   SAP SITE FOOTER (#footer, on every page)
+   System markup: styled after the atlanticgrupa.com footer —
+   centred uppercase links between red bars, quiet copyright.
+   ============================================================ */
+
+/* our page footer (.atl-footer: logo + social) sits right above this,
+   so the two read as one block, as on atlanticgrupa.com */
+#footer {
+  padding: var(--atl-sp-6) var(--atl-gap) var(--atl-sp-8);
+  background: var(--atl-white);
+  text-align: center;
+}
+
+#footer .footerRow,
+#footer .footerRow > .container {
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: none;
+}
+
+#footer #footerInnerLinksSocial {
+  margin: 0;
+}
+
+#footer #footerInnerLinksSocial .rightfloat {
+  display: none;
+}
+
+#footer #footerInnerLinksSocial ul.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  row-gap: var(--atl-sp-2);
+  float: none;
+  margin: 0 0 var(--atl-sp-8);
+  padding: 0;
+  list-style: none;
+}
+
+#footer #footerInnerLinksSocial ul.links li {
+  display: flex;
+  align-items: center;
+  float: none;
+  width: auto;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+/* red bar before every link, and one closing bar after the last */
+#footer #footerInnerLinksSocial ul.links li::before,
+#footer #footerInnerLinksSocial ul.links li:last-child::after {
+  content: '';
+  display: block;
+  width: 2px;
+  height: 24px;
+  background-color: var(--atl-red);
+}
+
+#footer #footerInnerLinksSocial ul.links a:not(#atl-link) {
+  display: block;
+  padding: 0 18px;
+  font-family: var(--atl-font-medium);
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #000 !important;
+  transition: color 0.2s ease;
+}
+
+#footer #footerInnerLinksSocial ul.links a:hover:not(#atl-link),
+#footer #footerInnerLinksSocial ul.links a:focus:not(#atl-link) {
+  color: var(--atl-red) !important;
+}
+
+#footerRowBottom p {
+  margin: 0;
+  font-family: var(--atl-font-book);
+  font-size: 14px;
+  line-height: 20px;
+  color: #000;
+}
+
+@media (max-width: 767px) {
+  #footer {
+    padding: var(--atl-sp-6) var(--atl-gap);
+  }
+  #footer .footerRow > .container {
+    text-align: center;
+  }
+  /* phones: a centred column under a short red dash, no bars */
+  #footer #footerInnerLinksSocial ul.links {
+    flex-direction: column;
+    row-gap: var(--atl-sp-3);
+    margin-bottom: var(--atl-sp-6);
+  }
+  #footer #footerInnerLinksSocial ul.links::before {
+    content: '';
+    display: block;
+    width: 18px;
+    height: 2px;
+    margin-bottom: var(--atl-sp-1);
+    background-color: var(--atl-red);
+  }
+  #footer #footerInnerLinksSocial ul.links li::before,
+  #footer #footerInnerLinksSocial ul.links li:last-child::after {
+    display: none;
   }
 }
