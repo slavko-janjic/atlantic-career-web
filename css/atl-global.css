@@ -2166,7 +2166,10 @@ body.job-page .btn-social-apply .caret {
   margin-left: var(--atl-sp-1);
 }
 
+/* SAP right-aligns the menu (.pull-right); the button now sits on the left */
 body.job-page .btn-social-apply .dropdown-menu {
+  left: 0;
+  right: auto;
   margin-top: var(--atl-sp-1);
   padding: var(--atl-sp-1) 0;
   border: 1px solid var(--atl-border);
