@@ -429,6 +429,10 @@ a {
     text-align: center;
     align-items: center;
   }
+  .atl-hero--dark .atl-hero__content {
+    text-align: left;
+    align-items: flex-start;
+  }
 }
 
 /* ---- atl-hero colour variants ---- */
